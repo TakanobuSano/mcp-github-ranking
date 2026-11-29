@@ -1,0 +1,20 @@
+{
+  "full_name": "elementalsouls/Claude-BugHunter",
+  "url": "https://github.com/elementalsouls/Claude-BugHunter",
+  "readme_cache_path": "output/readmes/elementalsouls__Claude-BugHunter.md",
+  "fetched_at": "2026-11-29T23:19:25.199276+00:00",
+  "repo_pushed_at_when_fetched": "2026-11-29T19:40:58Z",
+  "readme_length": 23437,
+  "readme_available": true,
+  "github_api_url": "https://api.github.com/repos/elementalsouls/Claude-BugHunter/readme",
+  "readme_name": "README.md",
+  "readme_path": "README.md",
+  "readme_html_url": "https://github.com/elementalsouls/Claude-BugHunter/blob/main/README.md",
+  "readme_download_url": "https://raw.githubusercontent.com/elementalsouls/Claude-BugHunter/main/README.md",
+  "readme_sha": "ea486ccf7a43c897f2724b835cb1e2d8b6d72c97",
+  "readme_size": 23722,
+  "last_used_at": "2026-11-29T23:19:25.199294+00:00",
+  "readme_truncated_for_claude_input": false,
+  "claude_input_max_chars": 30000,
+  "cache_status": "fetched"
+}
