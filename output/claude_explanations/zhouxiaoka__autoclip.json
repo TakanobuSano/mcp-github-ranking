@@ -1,0 +1,28 @@
+{
+  "full_name": "zhouxiaoka/autoclip",
+  "url": "https://github.com/zhouxiaoka/autoclip",
+  "generated_at": "2026-12-03T23:20:22.200165+00:00",
+  "model": "claude-haiku-4-5-20251001",
+  "prompt_version": "v1",
+  "readme_text_sha256": "4e29c974298c887f3482d8845fef9252b8e26b1b7e024c4e1770bc1994137d36",
+  "readme_length": 28210,
+  "readme_truncated_for_claude_input": false,
+  "readme_cache_path": "output/readmes/zhouxiaoka__autoclip.md",
+  "readme_meta_path": "output/readmes/zhouxiaoka__autoclip.json",
+  "anthropic_response_id": "msg_011ChfedJP3ZanmVRcyYAizh",
+  "anthropic_stop_reason": "end_turn",
+  "anthropic_usage": {
+    "input_tokens": 11578,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 134,
+    "service_tier": "standard",
+    "inference_geo": "not_available",
+    "speed": "standard"
+  },
+  "explanation_cache_path": "output/claude_explanations/zhouxiaoka__autoclip.md"
+}
