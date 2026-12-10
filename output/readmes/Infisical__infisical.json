@@ -1,0 +1,20 @@
+{
+  "full_name": "Infisical/infisical",
+  "url": "https://github.com/Infisical/infisical",
+  "readme_cache_path": "output/readmes/Infisical__infisical.md",
+  "fetched_at": "2026-12-10T23:20:01.670813+00:00",
+  "repo_pushed_at_when_fetched": "2026-12-10T23:02:39Z",
+  "readme_length": 20190,
+  "readme_available": true,
+  "github_api_url": "https://api.github.com/repos/Infisical/infisical/readme",
+  "readme_name": "README.md",
+  "readme_path": "README.md",
+  "readme_html_url": "https://github.com/Infisical/infisical/blob/main/README.md",
+  "readme_download_url": "https://raw.githubusercontent.com/Infisical/infisical/main/README.md",
+  "readme_sha": "a35a3d0ab31ae75a85e75e19e8c5e941c196212e",
+  "readme_size": 20192,
+  "last_used_at": "2026-12-10T23:20:01.670831+00:00",
+  "readme_truncated_for_claude_input": false,
+  "claude_input_max_chars": 30000,
+  "cache_status": "fetched"
+}

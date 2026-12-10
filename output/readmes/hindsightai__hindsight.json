@@ -13,8 +13,8 @@
   "readme_download_url": "https://raw.githubusercontent.com/hindsightai/hindsight/main/README.md",
   "readme_sha": "48e80f6555f14ee798e0d82e46ab21ccf433ba87",
   "readme_size": 26042,
-  "last_used_at": "2026-12-09T23:19:52.656267+00:00",
+  "last_used_at": "2026-12-10T23:19:49.794268+00:00",
   "readme_truncated_for_claude_input": false,
   "claude_input_max_chars": 30000,
-  "cache_status": "fetched"
+  "cache_status": "cache_hit"
 }

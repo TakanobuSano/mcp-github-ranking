@@ -13,8 +13,8 @@
   "readme_download_url": "https://raw.githubusercontent.com/andrewyng/openworker/main/README.md",
   "readme_sha": "281c73dcc5156c7925334ec7d8635d6132e5ea9e",
   "readme_size": 13967,
-  "last_used_at": "2026-12-09T23:20:00.366436+00:00",
+  "last_used_at": "2026-12-10T23:20:00.311161+00:00",
   "readme_truncated_for_claude_input": false,
   "claude_input_max_chars": 30000,
-  "cache_status": "fetched"
+  "cache_status": "cache_hit"
 }
