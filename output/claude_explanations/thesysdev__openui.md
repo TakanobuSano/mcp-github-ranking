@@ -1,0 +1,1 @@
+OpenUIは、LLMが生成するUIを構造化・ストリーミング対応させるフレームワークです。トークン効率がJSON比で最大67%削減でき、React・Vue・Svelte・Angular・SwiftUI・Jetpack Composeに対応。Slack・Teams・Discord等のチャットプラットフォームにも対応し、ライブラリ駆動のプロンプト生成とインクリメンタルレンダリングが特徴です。

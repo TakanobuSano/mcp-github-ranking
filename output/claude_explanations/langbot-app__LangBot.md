@@ -1,0 +1,1 @@
+LangBotはDiscord、Slack、Telegram、WeChat、QQなど複数のチャットアプリにAIエージェントをデプロイできるオープンソースプラットフォームです。OpenAI、Claude、DeepSeekなど主要なLLMに対応し、ワークフロー編集、知識ベース管理、プラグインシステムを備えており、コミュニティ管理やルーチン業務の自動化に活用できます。

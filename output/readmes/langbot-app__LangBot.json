@@ -1,0 +1,20 @@
+{
+  "full_name": "langbot-app/LangBot",
+  "url": "https://github.com/langbot-app/LangBot",
+  "readme_cache_path": "output/readmes/langbot-app__LangBot.md",
+  "fetched_at": "2026-12-11T23:19:36.415202+00:00",
+  "repo_pushed_at_when_fetched": "2026-12-11T19:59:16Z",
+  "readme_length": 10642,
+  "readme_available": true,
+  "github_api_url": "https://api.github.com/repos/langbot-app/LangBot/readme",
+  "readme_name": "README.md",
+  "readme_path": "README.md",
+  "readme_html_url": "https://github.com/langbot-app/LangBot/blob/master/README.md",
+  "readme_download_url": "https://raw.githubusercontent.com/langbot-app/LangBot/master/README.md",
+  "readme_sha": "5f80b51b7a061bcd86ea26c56fc9d8b43929d6c8",
+  "readme_size": 10695,
+  "last_used_at": "2026-12-11T23:19:36.415219+00:00",
+  "readme_truncated_for_claude_input": false,
+  "claude_input_max_chars": 30000,
+  "cache_status": "fetched"
+}

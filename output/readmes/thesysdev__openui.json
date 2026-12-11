@@ -1,0 +1,20 @@
+{
+  "full_name": "thesysdev/openui",
+  "url": "https://github.com/thesysdev/openui",
+  "readme_cache_path": "output/readmes/thesysdev__openui.md",
+  "fetched_at": "2026-12-11T23:19:33.213451+00:00",
+  "repo_pushed_at_when_fetched": "2026-12-11T11:42:51Z",
+  "readme_length": 19944,
+  "readme_available": true,
+  "github_api_url": "https://api.github.com/repos/thesysdev/openui/readme",
+  "readme_name": "README.md",
+  "readme_path": "README.md",
+  "readme_html_url": "https://github.com/thesysdev/openui/blob/main/README.md",
+  "readme_download_url": "https://raw.githubusercontent.com/thesysdev/openui/main/README.md",
+  "readme_sha": "abda4a93c2dee808ff9797e29aff44a50d5fe2ad",
+  "readme_size": 20195,
+  "last_used_at": "2026-12-11T23:19:33.213469+00:00",
+  "readme_truncated_for_claude_input": false,
+  "claude_input_max_chars": 30000,
+  "cache_status": "fetched"
+}
