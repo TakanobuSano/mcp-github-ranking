@@ -1,0 +1,20 @@
+{
+  "full_name": "OpenMontageInc/OpenMontage",
+  "url": "https://github.com/OpenMontageInc/OpenMontage",
+  "readme_cache_path": "output/readmes/OpenMontageInc__OpenMontage.md",
+  "fetched_at": "2026-12-16T23:20:19.717611+00:00",
+  "repo_pushed_at_when_fetched": "2026-12-16T17:25:28Z",
+  "readme_length": 46058,
+  "readme_available": true,
+  "github_api_url": "https://api.github.com/repos/OpenMontageInc/OpenMontage/readme",
+  "readme_name": "README.md",
+  "readme_path": "README.md",
+  "readme_html_url": "https://github.com/OpenMontageInc/OpenMontage/blob/main/README.md",
+  "readme_download_url": "https://raw.githubusercontent.com/OpenMontageInc/OpenMontage/main/README.md",
+  "readme_sha": "9382420ed938a5e08f01a3abaf61b426e899d9c7",
+  "readme_size": 46384,
+  "last_used_at": "2026-12-16T23:20:19.717630+00:00",
+  "readme_truncated_for_claude_input": true,
+  "claude_input_max_chars": 30000,
+  "cache_status": "fetched"
+}

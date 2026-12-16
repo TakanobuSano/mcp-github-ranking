@@ -1,0 +1,20 @@
+{
+  "full_name": "cloudflare/security-audit-skill",
+  "url": "https://github.com/cloudflare/security-audit-skill",
+  "readme_cache_path": "output/readmes/cloudflare__security-audit-skill.md",
+  "fetched_at": "2026-12-16T23:20:10.455351+00:00",
+  "repo_pushed_at_when_fetched": "2026-12-16T14:10:45Z",
+  "readme_length": 30028,
+  "readme_available": true,
+  "github_api_url": "https://api.github.com/repos/cloudflare/security-audit-skill/readme",
+  "readme_name": "README.md",
+  "readme_path": "README.md",
+  "readme_html_url": "https://github.com/cloudflare/security-audit-skill/blob/main/README.md",
+  "readme_download_url": "https://raw.githubusercontent.com/cloudflare/security-audit-skill/main/README.md",
+  "readme_sha": "cc653425967f0edfb993ce48587fd8b9eea7c0d4",
+  "readme_size": 30032,
+  "last_used_at": "2026-12-16T23:20:10.455373+00:00",
+  "readme_truncated_for_claude_input": true,
+  "claude_input_max_chars": 30000,
+  "cache_status": "fetched"
+}
