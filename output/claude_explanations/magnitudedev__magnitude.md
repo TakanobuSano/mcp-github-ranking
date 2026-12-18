@@ -1,0 +1,1 @@
+Magnitudeは、GPU・RAM・SSDにモデルを分散させて実行するオープンソースの推論エンジンです。Apple Silicon、NVIDIA、AMD、Intel、CPUなど様々なハードウェアに対応し、日常的なMacやPCで大規模モデルを動かせます。Pi、OpenCode、Hermes、Codexなど複数のエージェントと連携でき、完全無料でプライベートに利用できます。
