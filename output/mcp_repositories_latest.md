@@ -1,8 +1,8 @@
-最終更新: **2026-12-18 08:17:18 JST**
+最終更新: **2026-12-19 08:17:17 JST**
 
 MCP関連リポジトリに加え、Claude Code周辺で活用候補になりそうな関連ツールをGitHub Search APIで毎日自動収集してランキング化しています。
 
-Stars / Forks の差分は、UTC基準の前日データ（2026-12-16）との差分です。
+Stars / Forks の差分は、UTC基準の前日データ（2026-12-17）との差分です。
 CSVには最大500件を保存し、本文では上位100件を表示しています。
 
 > 注意: この一覧はClaude Codeでの動作を保証するものではありません。  
@@ -14,7 +14,7 @@ CSVには最大500件を保存し、本文では上位100件を表示してい�
 
 A collective list of free APIs
 
-⭐ **505,308 Stars**（+140）　🍴 **57,431 Forks**（+38）　/　🟢 **3,674 Open Issues**　/　Python
+⭐ **505,438 Stars**（+130）　🍴 **57,464 Forks**（+33）　/　🟢 **3,721 Open Issues**　/　Python
 
 Topics: `api` / `apis` / `dataset` / `development` / `free` / `list` / `lists` / `open-source`
 
@@ -22,7 +22,7 @@ Topics: `api` / `apis` / `dataset` / `development` / `free` / `list` / `lists` /
 
 Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:
 
-⭐ **502,890 Stars**（+1,123）　🍴 **120,400 Forks**（+159）　/　🟢 **1,030 Open Issues**　/　TypeScript
+⭐ **503,950 Stars**（+1,060）　🍴 **120,540 Forks**（+140）　/　🟢 **1,074 Open Issues**　/　TypeScript
 
 Topics: `agent-skills` / `ai` / `android` / `claude-code` / `cli` / `cpp` / `dsh-plugin` / `html`
 
@@ -30,7 +30,7 @@ Topics: `agent-skills` / `ai` / `android` / `claude-code` / `cli` / `cpp` / `dsh
 
 The AI that really does things. Any OS. Any Platform. The lobster way. 🦞
 
-⭐ **396,373 Stars**（+48）　🍴 **83,239 Forks**（+9）　/　🟢 **10,499 Open Issues**　/　TypeScript
+⭐ **396,414 Stars**（+41）　🍴 **83,255 Forks**（+16）　/　🟢 **10,553 Open Issues**　/　TypeScript
 
 Topics: `ai` / `assistant` / `crustacean` / `molty` / `openclaw` / `own-your-data` / `personal`
 
@@ -38,7 +38,7 @@ Topics: `ai` / `assistant` / `crustacean` / `molty` / `openclaw` / `own-your-dat
 
 Skills for Real Engineers. Straight from my .agents directory.
 
-⭐ **350,801 Stars**（+1,262）　🍴 **29,738 Forks**（+57）　/　🟢 **229 Open Issues**　/　Shell
+⭐ **352,002 Stars**（+1,201）　🍴 **29,847 Forks**（+109）　/　🟢 **229 Open Issues**　/　Shell
 
 Topics: `topicなし`
 
@@ -46,7 +46,7 @@ Topics: `topicなし`
 
 An agentic skills framework & software development methodology that works.
 
-⭐ **339,763 Stars**（+568）　🍴 **30,255 Forks**（+1）　/　🟢 **240 Open Issues**　/　Shell
+⭐ **340,414 Stars**（+651）　🍴 **30,301 Forks**（+46）　/　🟢 **241 Open Issues**　/　Shell
 
 Topics: `ai` / `brainstorming` / `coding` / `obra` / `sdlc` / `skills` / `subagent-driven-development` / `superpowers`
 
@@ -54,7 +54,7 @@ Topics: `ai` / `brainstorming` / `coding` / `obra` / `sdlc` / `skills` / `subage
 
 The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.
 
-⭐ **324,361 Stars**（+429）　🍴 **47,421 Forks**（+43）　/　🟢 **223 Open Issues**　/　JavaScript
+⭐ **324,707 Stars**（+346）　🍴 **47,476 Forks**（+55）　/　🟢 **197 Open Issues**　/　JavaScript
 
 Topics: `ai-agents` / `anthropic` / `claude` / `claude-code` / `developer-tools` / `llm` / `mcp` / `productivity`
 
@@ -62,7 +62,7 @@ Topics: `ai-agents` / `anthropic` / `claude` / `claude-code` / `developer-tools`
 
 The agent that grows with you
 
-⭐ **273,928 Stars**（+390）　🍴 **62,542 Forks**（-16）　/　🟢 **57,316 Open Issues**　/　Python
+⭐ **274,258 Stars**（+330）　🍴 **62,664 Forks**（+122）　/　🟢 **57,670 Open Issues**　/　Python
 
 Topics: `ai` / `ai-agent` / `ai-agents` / `anthropic` / `chatgpt` / `claude` / `claude-code` / `codex`
 
@@ -70,7 +70,7 @@ Topics: `ai` / `ai-agent` / `ai-agents` / `anthropic` / `chatgpt` / `claude` / `
 
 A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's observations on LLM coding pitfalls.
 
-⭐ **241,744 Stars**（+166）　🍴 **24,056 Forks**（+15）　/　🟢 **142 Open Issues**　/　不明
+⭐ **241,912 Stars**（+168）　🍴 **24,078 Forks**（+22）　/　🟢 **142 Open Issues**　/　不明
 
 Topics: `topicなし`
 
@@ -78,7 +78,7 @@ Topics: `topicなし`
 
 Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.
 
-⭐ **221,408 Stars**（+305）　🍴 **11,644 Forks**（-4）　/　🟢 **1,012 Open Issues**　/　TypeScript
+⭐ **221,715 Stars**（+307）　🍴 **11,670 Forks**（+26）　/　🟢 **1,021 Open Issues**　/　TypeScript
 
 Topics: `ai` / `ai-agents` / `ai-crawler` / `ai-scraping` / `ai-search` / `crawler` / `data-extraction` / `html-to-markdown`
 
@@ -86,7 +86,7 @@ Topics: `ai` / `ai-agents` / `ai-crawler` / `ai-scraping` / `ai-search` / `crawl
 
 Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.
 
-⭐ **215,398 Stars**（+718）　🍴 **12,625 Forks**（+25）　/　🟢 **421 Open Issues**　/　JavaScript
+⭐ **216,007 Stars**（+609）　🍴 **12,692 Forks**（+67）　/　🟢 **427 Open Issues**　/　JavaScript
 
 Topics: `agent-skills` / `ai-agents` / `claude` / `claude-code` / `claude-code-plugin` / `cursor-rules` / `developer-tools` / `llm`
 
@@ -94,31 +94,31 @@ Topics: `agent-skills` / `ai-agents` / `claude` / `claude-code` / `claude-code-p
 
 Public repository for Agent Skills
 
-⭐ **209,066 Stars**（+340）　🍴 **24,473 Forks**（+31）　/　🟢 **1,634 Open Issues**　/　Python
+⭐ **209,484 Stars**（+418）　🍴 **24,522 Forks**（+49）　/　🟢 **1,642 Open Issues**　/　Python
 
 Topics: `agent-skills`
 
-## 12位 [ultraworkers/claw-code](https://github.com/ultraworkers/claw-code)
-
-An agent-managed museum exhibit, built in Rust with Gajae-Code / LazyCodex — developed and maintained with no human intervention.
-
-⭐ **194,368 Stars**（-55）　🍴 **106,619 Forks**（-63）　/　🟢 **2 Open Issues**　/　Rust
-
-Topics: `topicなし`
-
-## 13位 [stablyai/orca](https://github.com/stablyai/orca)
+## 12位 [stablyai/orca](https://github.com/stablyai/orca)
 
 Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.
 
-⭐ **191,780 Stars**（+3,065）　🍴 **12,377 Forks**（+192）　/　🟢 **14,133 Open Issues**　/　TypeScript
+⭐ **194,406 Stars**（+2,626）　🍴 **12,566 Forks**（+189）　/　🟢 **14,415 Open Issues**　/　TypeScript
 
-Topics: `agent-ide` / `ai-agents` / `automation` / `bot` / `claude-code` / `codex` / `ghostty` / `grok-bot`
+Topics: `ade` / `agent-ide` / `ai-agents` / `automation` / `bot` / `claude-code` / `codex` / `ghostty`
+
+## 13位 [ultraworkers/claw-code](https://github.com/ultraworkers/claw-code)
+
+An agent-managed museum exhibit, built in Rust with Gajae-Code / LazyCodex — developed and maintained with no human intervention.
+
+⭐ **194,321 Stars**（-47）　🍴 **106,591 Forks**（-28）　/　🟢 **2 Open Issues**　/　Rust
+
+Topics: `topicなし`
 
 ## 14位 [ollama/ollama](https://github.com/ollama/ollama)
 
 Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.
 
-⭐ **190,526 Stars**（+126）　🍴 **19,679 Forks**（+29）　/　🟢 **5,230 Open Issues**　/　Go
+⭐ **190,653 Stars**（+127）　🍴 **19,700 Forks**（+21）　/　🟢 **5,241 Open Issues**　/　Go
 
 Topics: `deepseek` / `gemma` / `glm` / `go` / `golang` / `gpt-oss` / `llama` / `llm`
 
@@ -126,7 +126,7 @@ Topics: `deepseek` / `gemma` / `glm` / `go` / `golang` / `gpt-oss` / `llama` / `
 
 AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.
 
-⭐ **188,580 Stars**（+34）　🍴 **45,774 Forks**（-4）　/　🟢 **798 Open Issues**　/　Python
+⭐ **188,614 Stars**（+34）　🍴 **45,773 Forks**（-1）　/　🟢 **832 Open Issues**　/　Python
 
 Topics: `agentic-ai` / `agentic-workflow` / `agents` / `ai` / `ai-agent-builder` / `ai-agents` / `artificial-intelligence` / `automation`
 
@@ -134,7 +134,7 @@ Topics: `agentic-ai` / `agentic-workflow` / `agents` / `ai` / `ai-agent-builder`
 
 A complete AI agency at your fingertips - From frontend wizards to Reddit community ninjas, from whimsy injectors to reality checkers. Each agent is a specialized expert with personality, processes, and proven deliverables.
 
-⭐ **176,664 Stars**（+201）　🍴 **28,892 Forks**（+32）　/　🟢 **302 Open Issues**　/　Shell
+⭐ **176,826 Stars**（+162）　🍴 **28,916 Forks**（+24）　/　🟢 **302 Open Issues**　/　Shell
 
 Topics: `topicなし`
 
@@ -142,7 +142,7 @@ Topics: `topicなし`
 
 A modern GUI client based on Tauri, designed to run in Windows, macOS and Linux for tailored proxy experience
 
-⭐ **165,437 Stars**（+307）　🍴 **11,836 Forks**（+21）　/　🟢 **599 Open Issues**　/　TypeScript
+⭐ **165,716 Stars**（+279）　🍴 **11,865 Forks**（+29）　/　🟢 **604 Open Issues**　/　Rust
 
 Topics: `clash` / `clash-meta` / `clash-verge` / `linux` / `mac` / `mihomo` / `tauri-app` / `windows`
 
@@ -150,7 +150,7 @@ Topics: `clash` / `clash-meta` / `clash-verge` / `linux` / `mac` / `mihomo` / `t
 
 An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.
 
-⭐ **164,973 Stars**（+430）　🍴 **17,298 Forks**（+28）　/　🟢 **91 Open Issues**　/　Python
+⭐ **165,364 Stars**（+391）　🍴 **17,321 Forks**（+23）　/　🟢 **94 Open Issues**　/　Python
 
 Topics: `ai-skills` / `antigravity` / `claude` / `claude-code` / `codex` / `command-line` / `copilot` / `cursor-ai`
 
@@ -158,7 +158,7 @@ Topics: `ai-skills` / `antigravity` / `claude` / `claude-code` / `codex` / `comm
 
 Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.
 
-⭐ **163,246 Stars**（+76）　🍴 **25,873 Forks**（+16）　/　🟢 **1,627 Open Issues**　/　Python
+⭐ **163,294 Stars**（+48）　🍴 **25,893 Forks**（+20）　/　🟢 **1,641 Open Issues**　/　Python
 
 Topics: `agent` / `agentic-ai` / `agentic-framework` / `agentic-workflow` / `ai` / `automation` / `claude` / `deepseek`
 
@@ -166,7 +166,7 @@ Topics: `agent` / `agentic-ai` / `agentic-framework` / `agentic-workflow` / `ai`
 
 Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.
 
-⭐ **162,144 Stars**（+375）　🍴 **15,658 Forks**（+37）　/　🟢 **2,040 Open Issues**　/　Python
+⭐ **162,463 Stars**（+319）　🍴 **15,698 Forks**（+40）　/　🟢 **2,034 Open Issues**　/　Python
 
 Topics: `ai-agents` / `antigravity` / `ast` / `claude-code` / `code-analysis` / `code-search` / `codex` / `cursor`
 
@@ -174,7 +174,7 @@ Topics: `ai-agents` / `antigravity` / `ast` / `claude-code` / `code-analysis` / 
 
 A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness and more. Only official website: ccswitch.io
 
-⭐ **162,114 Stars**（+267）　🍴 **10,523 Forks**（+10）　/　🟢 **798 Open Issues**　/　Rust
+⭐ **162,386 Stars**（+272）　🍴 **10,538 Forks**（+15）　/　🟢 **812 Open Issues**　/　Rust
 
 Topics: `ai-tools` / `claude-code` / `codex` / `deepseek-harness` / `desktop-app` / `grok` / `grokbuild` / `hermes`
 
@@ -182,7 +182,7 @@ Topics: `ai-tools` / `claude-code` / `codex` / `deepseek-harness` / `desktop-app
 
 Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows - all through natural language commands.
 
-⭐ **159,527 Stars**（+31）　🍴 **24,771 Forks**（-405）　/　🟢 **12,505 Open Issues**　/　TypeScript
+⭐ **159,620 Stars**（+93）　🍴 **24,780 Forks**（+9）　/　🟢 **12,532 Open Issues**　/　TypeScript
 
 Topics: `topicなし`
 
@@ -190,7 +190,7 @@ Topics: `topicなし`
 
 Langflow is a powerful tool for building and deploying AI-powered agents and workflows.
 
-⭐ **157,358 Stars**（+20）　🍴 **10,508 Forks**（+1）　/　🟢 **1,535 Open Issues**　/　Python
+⭐ **157,375 Stars**（+17）　🍴 **10,519 Forks**（+11）　/　🟢 **1,551 Open Issues**　/　Python
 
 Topics: `agents` / `chatgpt` / `generative-ai` / `large-language-models` / `multiagent` / `react-flow`
 
@@ -198,7 +198,7 @@ Topics: `agents` / `chatgpt` / `generative-ai` / `large-language-models` / `mult
 
 利用 AI 大模型和自动化工作流，根据主题或关键词一键生成高清短视频。Generate HD short videos from a topic or keyword with an automated AI workflow.
 
-⭐ **149,582 Stars**（+147）　🍴 **24,168 Forks**（+34）　/　🟢 **106 Open Issues**　/　Python
+⭐ **149,702 Stars**（+120）　🍴 **24,191 Forks**（+23）　/　🟢 **109 Open Issues**　/　Python
 
 Topics: `ai-video-generator` / `content-creation` / `ffmpeg` / `instagram-reels` / `llm` / `python` / `short-video` / `subtitles`
 
@@ -206,7 +206,7 @@ Topics: `ai-video-generator` / `content-creation` / `ffmpeg` / `instagram-reels`
 
 FULL Augment Code, Claude Code, Cluely, CodeBuddy, Comet, Cursor, Devin AI, Junie, Kiro, Leap.new, Lovable, Manus, NotionAI, Orchids.app, Perplexity, Poke, Qoder, Replit, Same.dev, Trae, Traycer AI, VSCode Agent, Warp.dev, Windsurf, Xcode, Z.ai Code, Dia & v0. (And other Open Sourced) System Prompts, Internal Tools & AI Models
 
-⭐ **145,216 Stars**（+17）　🍴 **34,558 Forks**（-2）　/　🟢 **157 Open Issues**　/　不明
+⭐ **145,222 Stars**（+6）　🍴 **34,556 Forks**（-2）　/　🟢 **157 Open Issues**　/　不明
 
 Topics: `ai` / `bolt` / `cluely` / `copilot` / `cursor` / `cursorai` / `devin` / `github-copilot`
 
@@ -214,7 +214,7 @@ Topics: `ai` / `bolt` / `cluely` / `copilot` / `cursor` / `cursorai` / `devin` /
 
 Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.
 
-⭐ **144,653 Stars**（+262）　🍴 **21,454 Forks**（+20）　/　🟢 **72 Open Issues**　/　TypeScript
+⭐ **144,855 Stars**（+202）　🍴 **21,472 Forks**（+18）　/　🟢 **56 Open Issues**　/　TypeScript
 
 Topics: `agent-skills` / `ai-agents` / `claude-code` / `code-review` / `codex`
 
@@ -222,7 +222,7 @@ Topics: `agent-skills` / `ai-agents` / `claude-code` / `code-review` / `codex`
 
 Virtual whiteboard for sketching hand-drawn like diagrams
 
-⭐ **137,594 Stars**（+42）　🍴 **16,655 Forks**（+27）　/　🟢 **3,898 Open Issues**　/　TypeScript
+⭐ **137,646 Stars**（+52）　🍴 **16,670 Forks**（+15）　/　🟢 **3,899 Open Issues**　/　TypeScript
 
 Topics: `canvas` / `collaboration` / `diagrams` / `drawing` / `hacktoberfest` / `productivity` / `whiteboard`
 
@@ -230,7 +230,7 @@ Topics: `canvas` / `collaboration` / `diagrams` / `drawing` / `hacktoberfest` / 
 
 Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages
 
-⭐ **130,363 Stars**（+362）　🍴 **8,843 Forks**（+25）　/　🟢 **27 Open Issues**　/　JavaScript
+⭐ **131,003 Stars**（+640）　🍴 **8,889 Forks**（+46）　/　🟢 **32 Open Issues**　/　JavaScript
 
 Topics: `agent-skills` / `ai-agents` / `anti-slop` / `claude-code` / `codex` / `cursor` / `design-system` / `frontend`
 
@@ -238,7 +238,7 @@ Topics: `agent-skills` / `ai-agents` / `anti-slop` / `claude-code` / `codex` / `
 
 VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.
 
-⭐ **129,488 Stars**（+466）　🍴 **14,575 Forks**（+52）　/　🟢 **80 Open Issues**　/　Python
+⭐ **129,808 Stars**（+320）　🍴 **14,618 Forks**（+43）　/　🟢 **62 Open Issues**　/　Python
 
 Topics: `ai` / `audiobook` / `cuda` / `dubbing` / `elevenlabs-alternative` / `huggingface` / `local-first` / `mlx`
 
@@ -246,7 +246,7 @@ Topics: `ai` / `audiobook` / `cuda` / `dubbing` / `elevenlabs-alternative` / `hu
 
 The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.
 
-⭐ **127,749 Stars**（+408）　🍴 **7,793 Forks**（+8）　/　🟢 **72 Open Issues**　/　Rust
+⭐ **128,141 Stars**（+392）　🍴 **7,824 Forks**（+31）　/　🟢 **80 Open Issues**　/　Rust
 
 Topics: `agent-skills` / `ai` / `anti-slop` / `design` / `slop`
 
@@ -254,7 +254,7 @@ Topics: `agent-skills` / `ai` / `anti-slop` / `design` / `slop`
 
 why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable.
 
-⭐ **127,286 Stars**（+199）　🍴 **7,451 Forks**（+6）　/　🟢 **176 Open Issues**　/　Go
+⭐ **127,503 Stars**（+217）　🍴 **7,476 Forks**（+25）　/　🟢 **180 Open Issues**　/　Go
 
 Topics: `ai` / `anthropic` / `caveman` / `claude` / `claude-code` / `llm` / `meme` / `prompt-engineering`
 
@@ -262,7 +262,7 @@ Topics: `ai` / `anthropic` / `caveman` / `claude` / `claude-code` / `llm` / `mem
 
 Production-grade engineering skills for AI coding agents.
 
-⭐ **125,487 Stars**（+181）　🍴 **13,082 Forks**（+15）　/　🟢 **136 Open Issues**　/　JavaScript
+⭐ **125,639 Stars**（+152）　🍴 **13,100 Forks**（+18）　/　🟢 **143 Open Issues**　/　JavaScript
 
 Topics: `agent-skills` / `antigravity` / `claude-code` / `codex` / `cursor` / `skills`
 
@@ -270,7 +270,7 @@ Topics: `agent-skills` / `antigravity` / `claude-code` / `codex` / `cursor` / `s
 
 Stealth browser infrastructure for AI agents. 90.5% through bot walls on Stealth Bench V2, #1 of 7.
 
-⭐ **123,771 Stars**（+76）　🍴 **13,882 Forks**（+12）　/　🟢 **590 Open Issues**　/　Python
+⭐ **123,849 Stars**（+78）　🍴 **13,900 Forks**（+18）　/　🟢 **598 Open Issues**　/　Python
 
 Topics: `ai-agents` / `ai-tools` / `browser-agent` / `browser-automation` / `browser-infrastructure` / `browser-use` / `cdp` / `cloud-browser`
 
@@ -278,7 +278,7 @@ Topics: `ai-agents` / `ai-tools` / `browser-agent` / `browser-automation` / `bro
 
 Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Claude Code, OpenClaw, Codex, Gemini, Hermes, Copilot, OpenCode + More
 
-⭐ **123,248 Stars**（+104）　🍴 **10,820 Forks**（+16）　/　🟢 **99 Open Issues**　/　TypeScript
+⭐ **123,349 Stars**（+101）　🍴 **10,834 Forks**（+14）　/　🟢 **107 Open Issues**　/　TypeScript
 
 Topics: `ai` / `ai-agents` / `ai-memory` / `anthropic` / `artificial-intelligence` / `chromadb` / `claude` / `claude-agent-sdk`
 
@@ -286,7 +286,7 @@ Topics: `ai` / `ai-agents` / `ai-memory` / `anthropic` / `artificial-intelligenc
 
 The open-source app everyone uses to manage agents at work
 
-⭐ **122,703 Stars**（+280）　🍴 **20,497 Forks**（+39）　/　🟢 **6,817 Open Issues**　/　TypeScript
+⭐ **122,931 Stars**（+228）　🍴 **20,537 Forks**（+40）　/　🟢 **6,875 Open Issues**　/　TypeScript
 
 Topics: `acpx` / `agent-orchestration` / `agent-skills` / `agentic-ai` / `ai-agents` / `ai-engineering` / `ai-governance` / `ai-tools`
 
@@ -294,7 +294,7 @@ Topics: `acpx` / `agent-orchestration` / `agent-skills` / `agentic-ai` / `ai-age
 
 Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.
 
-⭐ **121,714 Stars**（+331）　🍴 **11,046 Forks**（+36）　/　🟢 **242 Open Issues**　/　Python
+⭐ **121,947 Stars**（+233）　🍴 **11,077 Forks**（+31）　/　🟢 **253 Open Issues**　/　Python
 
 Topics: `agent-infrastructure` / `ai-agent` / `ai-search` / `automation` / `bilibili` / `claude-code` / `cli` / `cursor`
 
@@ -302,7 +302,7 @@ Topics: `agent-infrastructure` / `ai-agent` / `ai-search` / `automation` / `bili
 
 The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, websites, apps, dashboards, presentations, images, and videos with your team and AI agents. Share work, exchange feedback, and iterate together in one workspace.
 
-⭐ **112,609 Stars**（+125）　🍴 **12,630 Forks**（+2）　/　🟢 **1,640 Open Issues**　/　TypeScript
+⭐ **112,725 Stars**（+116）　🍴 **12,642 Forks**（+12）　/　🟢 **1,647 Open Issues**　/　TypeScript
 
 Topics: `agent-skills` / `ai-design` / `byok` / `claude-code-for-design` / `claude-design` / `codex-design` / `cursor-design` / `deepseek`
 
@@ -310,39 +310,39 @@ Topics: `agent-skills` / `ai-design` / `byok` / `claude-code-for-design` / `clau
 
 Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.
 
-⭐ **111,859 Stars**（+398）　🍴 **7,655 Forks**（+3）　/　🟢 **387 Open Issues**　/　JavaScript
+⭐ **112,147 Stars**（+288）　🍴 **7,689 Forks**（+34）　/　🟢 **389 Open Issues**　/　JavaScript
 
 Topics: `agent-skills` / `ai-agents` / `architecture-diagram` / `claude-code` / `claude-skills` / `code-analysis` / `codex` / `coding-agents`
 
-## 39位 [google-gemini/gemini-cli](https://github.com/google-gemini/gemini-cli)
-
-An open-source AI agent that brings the power of Gemini directly into your terminal.
-
-⭐ **110,043 Stars**（±0）　🍴 **15,175 Forks**（+4）　/　🟢 **872 Open Issues**　/　TypeScript
-
-Topics: `ai` / `ai-agents` / `cli` / `gemini` / `gemini-api` / `mcp-client` / `mcp-server`
-
-## 40位 [D4Vinci/Scrapling](https://github.com/D4Vinci/Scrapling)
-
-🕷️ The BEST Web Scraping framework that handles everything from a single request to a full-scale crawl! Don't be shy, join here:  and follow here for daily tips and tricks:
-
-⭐ **109,765 Stars**（+102）　🍴 **11,578 Forks**（+16）　/　🟢 **7 Open Issues**　/　Python
-
-Topics: `ai` / `ai-scraping` / `automation` / `crawler` / `crawling` / `crawling-python` / `data` / `data-extraction`
-
-## 41位 [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes)
+## 39位 [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes)
 
 Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.
 
-⭐ **109,614 Stars**（+1,116）　🍴 **10,205 Forks**（+53）　/　🟢 **321 Open Issues**　/　TypeScript
+⭐ **110,131 Stars**（+517）　🍴 **10,260 Forks**（+55）　/　🟢 **268 Open Issues**　/　TypeScript
 
 Topics: `agent-skills` / `ai` / `ai-agents` / `ai-video` / `ai-video-editor` / `animation` / `claude-code` / `ffmpeg`
+
+## 40位 [google-gemini/gemini-cli](https://github.com/google-gemini/gemini-cli)
+
+An open-source AI agent that brings the power of Gemini directly into your terminal.
+
+⭐ **110,060 Stars**（+17）　🍴 **15,179 Forks**（+4）　/　🟢 **884 Open Issues**　/　TypeScript
+
+Topics: `ai` / `ai-agents` / `cli` / `gemini` / `gemini-api` / `mcp-client` / `mcp-server`
+
+## 41位 [D4Vinci/Scrapling](https://github.com/D4Vinci/Scrapling)
+
+🕷️ The BEST Web Scraping framework that handles everything from a single request to a full-scale crawl! Don't be shy, join here:  and follow here for daily tips and tricks:
+
+⭐ **109,861 Stars**（+96）　🍴 **11,601 Forks**（+23）　/　🟢 **11 Open Issues**　/　Python
+
+Topics: `ai` / `ai-scraping` / `automation` / `crawler` / `crawling` / `crawling-python` / `data` / `data-extraction`
 
 ## 42位 [ruvnet/RuView](https://github.com/ruvnet/RuView)
 
 π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.
 
-⭐ **107,659 Stars**（+83）　🍴 **14,024 Forks**（+10）　/　🟢 **430 Open Issues**　/　Rust
+⭐ **107,720 Stars**（+61）　🍴 **14,026 Forks**（+2）　/　🟢 **434 Open Issues**　/　Rust
 
 Topics: `claude` / `claude-code` / `esp32` / `firmware` / `home-assistant` / `home-automation` / `iot` / `mcp`
 
@@ -350,7 +350,7 @@ Topics: `claude` / `claude-code` / `esp32` / `firmware` / `home-assistant` / `ho
 
 The best way to control Claude Code, Codex and more from any computer or phone
 
-⭐ **103,955 Stars**（+1,025）　🍴 **17,434 Forks**（+147）　/　🟢 **5,485 Open Issues**　/　TypeScript
+⭐ **104,885 Stars**（+930）　🍴 **17,579 Forks**（+145）　/　🟢 **5,519 Open Issues**　/　TypeScript
 
 Topics: `agent-orchestration` / `agents` / `ai` / `chatgpt` / `claude` / `claude-code` / `code` / `vibe-coding`
 
@@ -358,7 +358,7 @@ Topics: `agent-orchestration` / `agents` / `ai` / `chatgpt` / `claude` / `claude
 
 Playwright is a framework for Web Testing and Automation. It allows testing Chromium, Firefox and WebKit with a single API.
 
-⭐ **102,768 Stars**（+85）　🍴 **7,220 Forks**（+13）　/　🟢 **30 Open Issues**　/　TypeScript
+⭐ **102,851 Stars**（+83）　🍴 **7,231 Forks**（+11）　/　🟢 **30 Open Issues**　/　TypeScript
 
 Topics: `automation` / `chrome` / `chromium` / `e2e-testing` / `electron` / `end-to-end-testing` / `firefox` / `javascript`
 
@@ -366,23 +366,23 @@ Topics: `automation` / `chrome` / `chromium` / `e2e-testing` / `electron` / `end
 
 The open-source CapCut alternative
 
-⭐ **100,639 Stars**（+67）　🍴 **10,118 Forks**（+9）　/　🟢 **389 Open Issues**　/　TypeScript
+⭐ **100,689 Stars**（+50）　🍴 **10,124 Forks**（+6）　/　🟢 **395 Open Issues**　/　TypeScript
 
 Topics: `editor` / `oss` / `videoeditor`
 
 ## 46位 [Ebony-Vinyl/dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model)
 
-在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型——完全免费，不限量。 All you do is install this plugin in dsh: no login, no sign-up, no API k...
+Our Free Model (OFM) 本地 AI 模型网关：接入 DeepSeek、Kimi、GLM、Qwen 等免费与自有账号渠道，提供 DSH 插件、独立服务与 Windows 桌面端，统一 OpenAI 兼容接口、多账号池、用量统计和自更新。Local AI gateway with free and acc...
 
-⭐ **99,335 Stars**（+309）　🍴 **2,887 Forks**（+20）　/　🟢 **146 Open Issues**　/　JavaScript
+⭐ **99,684 Stars**（+349）　🍴 **2,897 Forks**（+10）　/　🟢 **103 Open Issues**　/　JavaScript
 
-Topics: `ai-agents` / `deepseek` / `deepseek-harness` / `developer-tools` / `dsh` / `dsh-plugin` / `free-model` / `llm`
+Topics: `account-pool` / `ai-agents` / `ai-gateway` / `api-gateway` / `deepseek` / `deepseek-harness` / `desktop-app` / `developer-tools`
 
 ## 47位 [KnowifyLab/Understand-Anything](https://github.com/KnowifyLab/Understand-Anything)
 
 Graphs that teach > graphs that impress. Turn any code into an interactive knowledge graph you can explore, search, and ask questions about. Works with Claude Code, Codex, Cursor, Copilot, Gemini CLI, and more.
 
-⭐ **96,831 Stars**（+152）　🍴 **8,222 Forks**（+8）　/　🟢 **368 Open Issues**　/　TypeScript
+⭐ **96,958 Stars**（+127）　🍴 **8,237 Forks**（+15）　/　🟢 **371 Open Issues**　/　TypeScript
 
 Topics: `antigravity-skills` / `business-knowledge` / `claude-code` / `claude-skills` / `codebase-analysis` / `codex` / `codex-skills` / `developer-tools-ai-agent`
 
@@ -390,7 +390,7 @@ Topics: `antigravity-skills` / `business-knowledge` / `claude-code` / `claude-sk
 
 JavaScript API for Chrome and Firefox
 
-⭐ **95,963 Stars**（+3）　🍴 **9,584 Forks**（-3）　/　🟢 **194 Open Issues**　/　TypeScript
+⭐ **95,966 Stars**（+3）　🍴 **9,583 Forks**（-1）　/　🟢 **185 Open Issues**　/　TypeScript
 
 Topics: `automation` / `chrome` / `chromium` / `developer-tools` / `firefox` / `headless-chrome` / `node-module` / `testing`
 
@@ -398,7 +398,7 @@ Topics: `automation` / `chrome` / `chromium` / `developer-tools` / `firefox` / `
 
 🙌 OpenHands: AI-Driven Development
 
-⭐ **95,781 Stars**（+90）　🍴 **12,878 Forks**（+19）　/　🟢 **1,450 Open Issues**　/　TypeScript
+⭐ **95,842 Stars**（+61）　🍴 **12,890 Forks**（+12）　/　🟢 **1,437 Open Issues**　/　TypeScript
 
 Topics: `agent` / `artificial-intelligence` / `chatgpt` / `claude-ai` / `cli` / `developer-tools` / `gpt` / `llm`
 
@@ -406,7 +406,7 @@ Topics: `agent` / `artificial-intelligence` / `chatgpt` / `claude-ai` / `cli` / 
 
 Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.
 
-⭐ **95,406 Stars**（+191）　🍴 **14,616 Forks**（-168）　/　🟢 **379 Open Issues**　/　TypeScript
+⭐ **95,585 Stars**（+179）　🍴 **14,634 Forks**（+18）　/　🟢 **388 Open Issues**　/　TypeScript
 
 Topics: `agent` / `ai` / `dashboard` / `gemini-cli-extension` / `geopolitics` / `mcp` / `mcp-server` / `monitoring`
 
@@ -414,7 +414,7 @@ Topics: `agent` / `ai` / `dashboard` / `gemini-cli-extension` / `geopolitics` / 
 
 ~11.8B free tokens a month. 516 providers, 78 with free access. 304 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, token compression, encrypted keys. Free and open source (MIT). Works with Claude Code, Codex, Cursor, Cline and Copilot.
 
-⭐ **94,693 Stars**（+203）　🍴 **15,082 Forks**（+53）　/　🟢 **824 Open Issues**　/　TypeScript
+⭐ **94,867 Stars**（+174）　🍴 **15,138 Forks**（+56）　/　🟢 **686 Open Issues**　/　TypeScript
 
 Topics: `a2a` / `ai-agents` / `ai-gateway` / `anthropic` / `claude` / `claude-code` / `cline` / `codex`
 
@@ -422,7 +422,7 @@ Topics: `a2a` / `ai-agents` / `ai-gateway` / `anthropic` / `claude` / `claude-co
 
 Model Context Protocol Reference Servers
 
-⭐ **92,974 Stars**（+32）　🍴 **12,087 Forks**（+4）　/　🟢 **12 Open Issues**　/　TypeScript
+⭐ **92,999 Stars**（+25）　🍴 **12,088 Forks**（+1）　/　🟢 **15 Open Issues**　/　TypeScript
 
 Topics: `topicなし`
 
@@ -430,7 +430,7 @@ Topics: `topicなし`
 
 Storybook is the industry standard workshop for building, documenting, and testing UI components in isolation
 
-⭐ **91,987 Stars**（+12）　🍴 **10,563 Forks**（-4）　/　🟢 **1,843 Open Issues**　/　TypeScript
+⭐ **91,997 Stars**（+10）　🍴 **10,569 Forks**（+6）　/　🟢 **1,847 Open Issues**　/　TypeScript
 
 Topics: `angular` / `components` / `design-systems` / `documentation` / `html` / `javascript` / `react` / `react-native`
 
@@ -438,7 +438,7 @@ Topics: `angular` / `components` / `design-systems` / `documentation` / `html` /
 
 Generation of diagrams like flowcharts or sequence diagrams from text in a similar manner as markdown
 
-⭐ **91,560 Stars**（+24）　🍴 **9,631 Forks**（+6）　/　🟢 **1,551 Open Issues**　/　TypeScript
+⭐ **91,579 Stars**（+19）　🍴 **9,638 Forks**（+7）　/　🟢 **1,299 Open Issues**　/　TypeScript
 
 Topics: `diagrams` / `diagrams-as-code` / `documentation` / `flowchart` / `javascript` / `mindmap` / `typescript` / `uml-diagrams`
 
@@ -446,7 +446,7 @@ Topics: `diagrams` / `diagrams-as-code` / `documentation` / `flowchart` / `javas
 
 CLI proxy that reduces LLM token consumption by 60-90% on common dev commands. Single Rust binary, zero dependencies
 
-⭐ **90,203 Stars**（+88）　🍴 **5,862 Forks**（+11）　/　🟢 **1,764 Open Issues**　/　Rust
+⭐ **90,307 Stars**（+104）　🍴 **5,871 Forks**（+9）　/　🟢 **1,769 Open Issues**　/　Rust
 
 Topics: `agentic-coding` / `ai-coding` / `anthropic` / `claude-code` / `cli` / `command-line-tool` / `cost-reduction` / `developer-tools`
 
@@ -454,7 +454,7 @@ Topics: `agentic-coding` / `ai-coding` / `anthropic` / `claude-code` / `cli` / `
 
 Create and edit videos with AI agents. OpenMontage is an open-source video production system that turns plain-language prompts into complete videos, from scripting and animation to voiceovers, editing and final rendering.
 
-⭐ **89,306 Stars**（+278）　🍴 **12,218 Forks**（+46）　/　🟢 **382 Open Issues**　/　Python
+⭐ **89,506 Stars**（+200）　🍴 **12,257 Forks**（+39）　/　🟢 **394 Open Issues**　/　Python
 
 Topics: `agent` / `agentic-ai` / `ai` / `claude` / `copilot` / `cursor` / `elevenlabs` / `ffmpeg`
 
@@ -462,7 +462,7 @@ Topics: `agent` / `agentic-ai` / `ai` / `claude` / `copilot` / `cursor` / `eleve
 
 Official Crawl4AI Cloud: a hosted web scraping, extraction, and search API for AI agents. Free API key, 1,000 credits a month, no card. Fully open source: this repo is the Apache-2.0 crawler that powers it, and you can self-host it.
 
-⭐ **89,117 Stars**（+36）　🍴 **9,326 Forks**（+10）　/　🟢 **425 Open Issues**　/　Python
+⭐ **89,157 Stars**（+40）　🍴 **9,333 Forks**（+7）　/　🟢 **417 Open Issues**　/　Python
 
 Topics: `ai` / `ai-agents` / `crawl4ai-cloud` / `crawler` / `data-extraction` / `llm` / `markdown` / `mcp`
 
@@ -470,7 +470,7 @@ Topics: `ai` / `ai-agents` / `crawl4ai-cloud` / `crawler` / `data-extraction` / 
 
 ✨ Zero-config AI chat assistant. No API key needed — sign up and instantly chat with GPT-5, Claude 4, Gemini 2.5, DeepSeek & 100+ top models. Pay-as-you-go save...
 
-⭐ **88,971 Stars**（-5）　🍴 **58,210 Forks**（-8）　/　🟢 **893 Open Issues**　/　TypeScript
+⭐ **88,972 Stars**（+1）　🍴 **58,204 Forks**（-6）　/　🟢 **895 Open Issues**　/　TypeScript
 
 Topics: `calclaude` / `claude` / `cross-platform` / `desktop` / `fe` / `gemini` / `gemini-pro` / `gemini-server`
 
@@ -478,7 +478,7 @@ Topics: `calclaude` / `claude` / `cross-platform` / `desktop` / `fe` / `gemini` 
 
 A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings
 
-⭐ **88,567 Stars**（+264）　🍴 **6,084 Forks**（-185）　/　🟢 **29 Open Issues**　/　JavaScript
+⭐ **88,794 Stars**（+227）　🍴 **6,108 Forks**（+24）　/　🟢 **33 Open Issues**　/　JavaScript
 
 Topics: `topicなし`
 
@@ -486,7 +486,7 @@ Topics: `topicなし`
 
 🤯 LobeHub - Super-Agents on Your Team. Add super-agents to the chats your team already uses.They take on work by themselves and get better every week.
 
-⭐ **86,735 Stars**（+11）　🍴 **16,434 Forks**（+4）　/　🟢 **1,431 Open Issues**　/　TypeScript
+⭐ **86,761 Stars**（+26）　🍴 **16,440 Forks**（+6）　/　🟢 **1,434 Open Issues**　/　TypeScript
 
 Topics: `agent` / `agent-collaboration` / `agent-harness` / `loop-engineering` / `mcp` / `personal-assistant` / `proactive-agent` / `skills`
 
@@ -494,31 +494,31 @@ Topics: `agent` / `agent-collaboration` / `agent-harness` / `loop-engineering` /
 
 An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.
 
-⭐ **86,578 Stars**（+43）　🍴 **12,286 Forks**（+10）　/　🟢 **1,070 Open Issues**　/　Python
+⭐ **86,607 Stars**（+29）　🍴 **12,300 Forks**（+14）　/　🟢 **1,108 Open Issues**　/　Python
 
 Topics: `agent` / `agentic` / `agentic-framework` / `agentic-workflow` / `ai` / `ai-agents` / `deep-research` / `harness`
 
-## 62位 [laravel/laravel](https://github.com/laravel/laravel)
-
-Laravel is a web application framework with expressive, elegant syntax. We’ve already laid the foundation for your next big idea — freeing you to create without sweating the small things.
-
-⭐ **85,501 Stars**（+24）　🍴 **24,697 Forks**（-408）　/　🟢 **31 Open Issues**　/　Blade
-
-Topics: `framework` / `laravel` / `php`
-
-## 63位 [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill)
+## 62位 [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill)
 
 The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.
 
-⭐ **85,366 Stars**（+294）　🍴 **7,720 Forks**（+1）　/　🟢 **64 Open Issues**　/　Python
+⭐ **85,651 Stars**（+285）　🍴 **7,750 Forks**（+30）　/　🟢 **60 Open Issues**　/　Python
 
 Topics: `agent-skills` / `artificial-intelligence` / `automation` / `bot` / `codex` / `command-line` / `data-science` / `dsh`
+
+## 63位 [laravel/laravel](https://github.com/laravel/laravel)
+
+Laravel is a web application framework with expressive, elegant syntax. We’ve already laid the foundation for your next big idea — freeing you to create without sweating the small things.
+
+⭐ **85,528 Stars**（+27）　🍴 **24,695 Forks**（-2）　/　🟢 **31 Open Issues**　/　Blade
+
+Topics: `framework` / `laravel` / `php`
 
 ## 64位 [hugohe3/ppt-master](https://github.com/hugohe3/ppt-master)
 
 AI turns documents or topics into real, native PowerPoint decks—with native shapes, transitions and animations, data-backed charts and tables on demand, audio narration from speaker notes, and support for your own .pptx templates. · by Hugo He
 
-⭐ **85,320 Stars**（+236）　🍴 **6,576 Forks**（+8）　/　🟢 **1 Open Issues**　/　Python
+⭐ **85,504 Stars**（+184）　🍴 **6,582 Forks**（+6）　/　🟢 **3 Open Issues**　/　Python
 
 Topics: `ai-agent` / `aippt` / `office` / `powerpoint` / `powerpoint-generation` / `ppt` / `pptx` / `presentation`
 
@@ -526,7 +526,7 @@ Topics: `ai-agent` / `aippt` / `office` / `powerpoint` / `powerpoint-generation`
 
 PhotoCraft: An open-source photo editor written from scratch in pure Rust
 
-⭐ **84,938 Stars**（+140）　🍴 **14,743 Forks**（+14）　/　🟢 **6,094 Open Issues**　/　Rust
+⭐ **85,070 Stars**（+132）　🍴 **14,758 Forks**（+15）　/　🟢 **6,254 Open Issues**　/　Rust
 
 Topics: `art` / `image-editing` / `image-editing-software` / `image-editor` / `images` / `photo-editing` / `rust`
 
@@ -534,7 +534,7 @@ Topics: `art` / `image-editing` / `image-editing-software` / `image-editor` / `i
 
 🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive me...
 
-⭐ **84,607 Stars**（+92）　🍴 **9,956 Forks**（+6）　/　🟢 **649 Open Issues**　/　TypeScript
+⭐ **84,684 Stars**（+77）　🍴 **9,965 Forks**（+9）　/　🟢 **661 Open Issues**　/　TypeScript
 
 Topics: `agent-memory` / `agent-orchestration` / `agentic-ai` / `agentic-workflow` / `ai-agents` / `autonomous-agents` / `claude` / `claude-code`
 
@@ -542,7 +542,7 @@ Topics: `agent-memory` / `agent-orchestration` / `agentic-ai` / `agentic-workflo
 
 Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.
 
-⭐ **84,488 Stars**（+114）　🍴 **7,909 Forks**（-52）　/　🟢 **908 Open Issues**　/　Python
+⭐ **84,619 Stars**（+131）　🍴 **7,917 Forks**（+8）　/　🟢 **893 Open Issues**　/　Python
 
 Topics: `agent` / `ai` / `chatgpt` / `deepseek` / `fine-tuning` / `gemma` / `image-generation` / `llama`
 
@@ -550,7 +550,7 @@ Topics: `agent` / `ai` / `chatgpt` / `deepseek` / `fine-tuning` / `gemma` / `ima
 
 Learn AI Engineering! Learn it. Build it. Ship it for others.
 
-⭐ **83,490 Stars**（+83）　🍴 **15,053 Forks**（+7）　/　🟢 **81 Open Issues**　/　Python
+⭐ **83,602 Stars**（+112）　🍴 **15,092 Forks**（+39）　/　🟢 **82 Open Issues**　/　Python
 
 Topics: `agents` / `ai` / `ai-agents` / `ai-engineering` / `computer-vision` / `course` / `deep-learning` / `dsh`
 
@@ -558,7 +558,7 @@ Topics: `agents` / `ai` / `ai-agents` / `ai-engineering` / `computer-vision` / `
 
 Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.
 
-⭐ **82,686 Stars**（+166）　🍴 **5,684 Forks**（-10）　/　🟢 **34 Open Issues**　/　HTML
+⭐ **82,861 Stars**（+175）　🍴 **5,700 Forks**（+16）　/　🟢 **38 Open Issues**　/　HTML
 
 Topics: `agent-skills` / `claude-code` / `codex` / `data-visualization` / `diagrams` / `drawio` / `mermaid` / `svg`
 
@@ -566,31 +566,31 @@ Topics: `agent-skills` / `claude-code` / `codex` / `data-visualization` / `diagr
 
 Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20% fewer tokens for coding agents, 60-95% fewer tokens for JSON, same answers. Library, proxy, MCP server.
 
-⭐ **82,231 Stars**（+50）　🍴 **6,523 Forks**（+7）　/　🟢 **381 Open Issues**　/　Python
+⭐ **82,283 Stars**（+52）　🍴 **6,530 Forks**（+7）　/　🟢 **388 Open Issues**　/　Python
 
 Topics: `agent` / `ai` / `anthropic` / `claude-code` / `compression` / `context-engineering` / `context-window` / `cursor`
 
-## 71位 [netdata/netdata](https://github.com/netdata/netdata)
-
-Full-stack observability · Metrics · Logs · Traces · Flows · Topology · Infrastructure · APM · NPM · DBM · RUM · Synthetics · Cloud · AI SRE · OpenTelemetry · SNMP · NetFlow/IPFIX/sFlow · IPMI · Redfish · 2000+ integrations
-
-⭐ **81,942 Stars**（+10）　🍴 **6,771 Forks**（-1）　/　🟢 **477 Open Issues**　/　Go
-
-Topics: `ai` / `anomaly-detection` / `dashboard` / `data-visualization` / `database` / `devops` / `docker` / `grafana`
-
-## 72位 [blader/humanizer](https://github.com/blader/humanizer)
+## 71位 [blader/humanizer](https://github.com/blader/humanizer)
 
 Agent skill that removes signs of AI-generated writing from text
 
-⭐ **81,839 Stars**（+356）　🍴 **6,504 Forks**（+19）　/　🟢 **6 Open Issues**　/　Python
+⭐ **82,173 Stars**（+334）　🍴 **6,542 Forks**（+38）　/　🟢 **6 Open Issues**　/　Python
 
 Topics: `agent-skills` / `ai-humanizer` / `ai-writing` / `chatgpt` / `claude` / `claude-code` / `codex` / `cursor`
+
+## 72位 [netdata/netdata](https://github.com/netdata/netdata)
+
+Full-stack observability · Metrics · Logs · Traces · Flows · Topology · Infrastructure · APM · NPM · DBM · RUM · Synthetics · Cloud · AI SRE · OpenTelemetry · SNMP · NetFlow/IPFIX/sFlow · IPMI · Redfish · 2000+ integrations
+
+⭐ **81,950 Stars**（+8）　🍴 **6,772 Forks**（+1）　/　🟢 **483 Open Issues**　/　Go
+
+Topics: `ai` / `anomaly-detection` / `dashboard` / `data-visualization` / `database` / `devops` / `docker` / `grafana`
 
 ## 73位 [abi/screenshot-to-code](https://github.com/abi/screenshot-to-code)
 
 Drop in a screenshot and convert it to clean code (HTML/Tailwind/React/Vue)
 
-⭐ **81,832 Stars**（+17）　🍴 **10,009 Forks**（+3）　/　🟢 **152 Open Issues**　/　Python
+⭐ **81,845 Stars**（+13）　🍴 **10,012 Forks**（+3）　/　🟢 **153 Open Issues**　/　Python
 
 Topics: `topicなし`
 
@@ -598,7 +598,7 @@ Topics: `topicなし`
 
 Bash is all you need -  A nano claude code–like 「agent harness」, built from 0 to 1
 
-⭐ **81,779 Stars**（+29）　🍴 **12,992 Forks**（+2）　/　🟢 **120 Open Issues**　/　Python
+⭐ **81,812 Stars**（+33）　🍴 **12,997 Forks**（+5）　/　🟢 **121 Open Issues**　/　Python
 
 Topics: `agent` / `agent-development` / `ai-agent` / `claude` / `claude-code` / `educational` / `llm` / `python`
 
@@ -606,7 +606,7 @@ Topics: `agent` / `agent-development` / `ai-agent` / `claude` / `claude-code` / 
 
 Open-source AI penetration testing tool to find and fix your app’s vulnerabilities.
 
-⭐ **80,887 Stars**（+145）　🍴 **9,464 Forks**（+21）　/　🟢 **755 Open Issues**　/　Python
+⭐ **81,026 Stars**（+139）　🍴 **9,490 Forks**（+26）　/　🟢 **766 Open Issues**　/　Python
 
 Topics: `agents` / `ai-hacking` / `ai-penetration-testing` / `ai-pentesting` / `ai-security` / `artificial-intelligence` / `bug-bounty` / `code-quality`
 
@@ -614,7 +614,7 @@ Topics: `agents` / `ai-hacking` / `ai-penetration-testing` / `ai-pentesting` / `
 
 Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)
 
-⭐ **80,856 Stars**（+182）　🍴 **12,447 Forks**（-65）　/　🟢 **510 Open Issues**　/　Python
+⭐ **80,977 Stars**（+121）　🍴 **12,471 Forks**（+24）　/　🟢 **508 Open Issues**　/　Python
 
 Topics: `topicなし`
 
@@ -622,7 +622,7 @@ Topics: `topicなし`
 
 Pre-indexed code knowledge graph, auto syncs on code changes, for Claude Code, Codex, Gemini, Cursor, OpenCode, AntiGravity, Kiro, CoPilot, and Hermes Agent — fewer tokens, fewer tool calls, 100% local
 
-⭐ **80,373 Stars**（+59）　🍴 **5,369 Forks**（+7）　/　🟢 **370 Open Issues**　/　TypeScript
+⭐ **80,425 Stars**（+52）　🍴 **5,370 Forks**（+1）　/　🟢 **370 Open Issues**　/　TypeScript
 
 Topics: `topicなし`
 
@@ -630,7 +630,7 @@ Topics: `topicなし`
 
 高性价比人生指南: 长寿防病、急救、省钱理财、法律红线、失业与工伤、医保社保、恋爱婚育、怀孕育儿、创业与做平台合规、出国与技能。每条写明成本、收益、证据等级和原始出处，只引期刊论文与官方文件。
 
-⭐ **79,531 Stars**（+125）　🍴 **7,060 Forks**（+14）　/　🟢 **20 Open Issues**　/　HTML
+⭐ **79,613 Stars**（+82）　🍴 **7,061 Forks**（+1）　/　🟢 **20 Open Issues**　/　HTML
 
 Topics: `topicなし`
 
@@ -638,7 +638,7 @@ Topics: `topicなし`
 
 🐹 Open-source Mac and PC cleaner. Keep your machine clean, light, and running like new. Fast CLI, plus native Mac and Windows apps.
 
-⭐ **78,365 Stars**（+80）　🍴 **2,870 Forks**（+5）　/　🟢 **10 Open Issues**　/　Shell
+⭐ **78,428 Stars**（+63）　🍴 **2,873 Forks**（+3）　/　🟢 **6 Open Issues**　/　Shell
 
 Topics: `analyzer` / `appcleaner` / `clean` / `cleaner` / `cleanmymac` / `command-line` / `daisydisk` / `deepseek-harness`
 
@@ -646,7 +646,7 @@ Topics: `analyzer` / `appcleaner` / `clean` / `cleaner` / `cleanmymac` / `comman
 
 LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。  LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashbo...
 
-⭐ **77,493 Stars**（+68）　🍴 **60,086 Forks**（+24）　/　🟢 **55 Open Issues**　/　Python
+⭐ **77,553 Stars**（+60）　🍴 **60,109 Forks**（+23）　/　🟢 **53 Open Issues**　/　Python
 
 Topics: `a-stock` / `ai-agent` / `aigc` / `llm` / `quant` / `quantitative-finance` / `quantitative-trading`
 
@@ -654,7 +654,7 @@ Topics: `a-stock` / `ai-agent` / `aigc` / `llm` / `quant` / `quantitative-financ
 
 A progressive TypeScript framework for Node.js backends: from a small API in one file to efficient, scalable, enterprise-grade systems 🚀
 
-⭐ **77,238 Stars**（+20）　🍴 **8,596 Forks**（-4）　/　🟢 **52 Open Issues**　/　TypeScript
+⭐ **77,276 Stars**（+38）　🍴 **8,596 Forks**（±0）　/　🟢 **52 Open Issues**　/　TypeScript
 
 Topics: `framework` / `hacktoberfest` / `javascript` / `javascript-framework` / `microservices` / `nest` / `nestjs` / `node`
 
@@ -662,7 +662,7 @@ Topics: `framework` / `hacktoberfest` / `javascript` / `javascript-framework` / 
 
 Open Data Platform for analysts, quants and AI agents.
 
-⭐ **76,430 Stars**（+24）　🍴 **8,009 Forks**（+1）　/　🟢 **134 Open Issues**　/　Python
+⭐ **76,515 Stars**（+85）　🍴 **8,018 Forks**（+9）　/　🟢 **133 Open Issues**　/　Python
 
 Topics: `ai` / `crypto` / `derivatives` / `economics` / `equity` / `finance` / `fixed-income` / `machine-learning`
 
@@ -670,7 +670,7 @@ Topics: `ai` / `crypto` / `derivatives` / `economics` / `equity` / `finance` / `
 
 A terminal for a more modern age
 
-⭐ **75,900 Stars**（+13）　🍴 **4,399 Forks**（±0）　/　🟢 **2,770 Open Issues**　/　TypeScript
+⭐ **75,912 Stars**（+12）　🍴 **4,402 Forks**（+3）　/　🟢 **2,773 Open Issues**　/　TypeScript
 
 Topics: `serial` / `ssh-client` / `telnet-client` / `terminal` / `terminal-emulators`
 
@@ -678,7 +678,7 @@ Topics: `serial` / `ssh-client` / `telnet-client` / `terminal` / `terminal-emula
 
 🗂 The essential checklist for modern web development, for humans and AI agents
 
-⭐ **75,038 Stars**（+5）　🍴 **6,768 Forks**（-1）　/　🟢 **27 Open Issues**　/　MDX
+⭐ **75,048 Stars**（+10）　🍴 **6,773 Forks**（+5）　/　🟢 **29 Open Issues**　/　MDX
 
 Topics: `ai-agent` / `ai-agents` / `checklist` / `css` / `front-end-developer-tool` / `front-end-development` / `frontend` / `guidelines`
 
@@ -686,7 +686,7 @@ Topics: `ai-agent` / `ai-agents` / `checklist` / `css` / `front-end-developer-to
 
 Leaked system prompts of ChatGPT, Claude, Gemini and more. The hidden system prompt of every popular chatbot, in full, every version since May 2025. Also Anthropic Claude Code, OpenAI Codex, Google Antigravity, xAI Grok, Meta Muse, Moonshot Kimi, Alibaba Qwen, Z.ai GLM ZCode, MiniMax, Cursor, Perplexity, DeepSeek and 30+ others. Updated daily.
 
-⭐ **74,826 Stars**（+51）　🍴 **12,202 Forks**（-3）　/　🟢 **22 Open Issues**　/　JavaScript
+⭐ **74,874 Stars**（+48）　🍴 **12,212 Forks**（+10）　/　🟢 **22 Open Issues**　/　JavaScript
 
 Topics: `ai` / `ai-agents` / `ai-prompts` / `anthropic` / `chatbot` / `chatgpt` / `claude` / `claude-code`
 
@@ -694,7 +694,7 @@ Topics: `ai` / `ai-agents` / `ai-prompts` / `anthropic` / `chatbot` / `chatgpt` 
 
 Hindsight: Agent Memory That Learns
 
-⭐ **74,522 Stars**（+492）　🍴 **9,220 Forks**（+55）　/　🟢 **207 Open Issues**　/　Python
+⭐ **74,821 Stars**（+299）　🍴 **9,243 Forks**（+23）　/　🟢 **173 Open Issues**　/　Python
 
 Topics: `agentic-ai` / `agents` / `ai-memory` / `memory`
 
@@ -702,7 +702,7 @@ Topics: `agentic-ai` / `agents` / `ai-memory` / `memory`
 
 "CLI-Anything: Making ALL Software Agent-Native" -- CLI-Hub:
 
-⭐ **74,386 Stars**（+241）　🍴 **6,827 Forks**（-3）　/　🟢 **443 Open Issues**　/　Python
+⭐ **74,606 Stars**（+220）　🍴 **6,847 Forks**（+20）　/　🟢 **445 Open Issues**　/　Python
 
 Topics: `topicなし`
 
@@ -710,7 +710,7 @@ Topics: `topicなし`
 
 from vibe coding to agentic engineering - practice makes claude perfect
 
-⭐ **72,456 Stars**（+1,225）　🍴 **7,098 Forks**（+79）　/　🟢 **67 Open Issues**　/　HTML
+⭐ **73,519 Stars**（+1,063）　🍴 **7,140 Forks**（+42）　/　🟢 **74 Open Issues**　/　HTML
 
 Topics: `agentic-ai` / `agentic-coding` / `agentic-engineering` / `agentic-workflow` / `ai` / `ai-agents` / `anthropic` / `best-practices`
 
@@ -718,7 +718,7 @@ Topics: `agentic-ai` / `agentic-coding` / `agentic-engineering` / `agentic-workf
 
 Autonomous coding agent as an SDK, IDE extension, or CLI assistant.
 
-⭐ **72,244 Stars**（+27）　🍴 **8,146 Forks**（+19）　/　🟢 **1,912 Open Issues**　/　TypeScript
+⭐ **72,271 Stars**（+27）　🍴 **8,168 Forks**（+22）　/　🟢 **1,915 Open Issues**　/　TypeScript
 
 Topics: `topicなし`
 
@@ -726,7 +726,7 @@ Topics: `topicなし`
 
 Get your documents ready for gen AI
 
-⭐ **72,117 Stars**（+59）　🍴 **5,642 Forks**（+5）　/　🟢 **1,346 Open Issues**　/　Python
+⭐ **72,154 Stars**（+37）　🍴 **5,653 Forks**（+11）　/　🟢 **1,357 Open Issues**　/　Python
 
 Topics: `ai` / `convert` / `document-parser` / `document-parsing` / `documents` / `docx` / `html` / `markdown`
 
@@ -734,7 +734,7 @@ Topics: `ai` / `convert` / `document-parser` / `document-parsing` / `documents` 
 
 OmO: Just type "mass ulw" keyword with your prompt. Now you are the master of graph engineering.
 
-⭐ **71,573 Stars**（+28）　🍴 **5,874 Forks**（+4）　/　🟢 **2,444 Open Issues**　/　TypeScript
+⭐ **71,581 Stars**（+8）　🍴 **5,872 Forks**（-2）　/　🟢 **2,438 Open Issues**　/　TypeScript
 
 Topics: `ai` / `ai-agents` / `anthropic` / `chatgpt` / `claude` / `claude-skills` / `codex` / `cursor`
 
@@ -742,7 +742,7 @@ Topics: `ai` / `ai-agents` / `anthropic` / `chatgpt` / `claude` / `claude-skills
 
 Anti-AI-slop design skill for Claude Code, Cursor, and Codex.
 
-⭐ **71,090 Stars**（+252）　🍴 **4,073 Forks**（+26）　/　🟢 **92 Open Issues**　/　CSS
+⭐ **71,302 Stars**（+212）　🍴 **4,102 Forks**（+29）　/　🟢 **98 Open Issues**　/　CSS
 
 Topics: `topicなし`
 
@@ -750,7 +750,7 @@ Topics: `topicなし`
 
 The Memory Layer for AI Agents - Drop-in memory infrastructure for AI agents and apps. Context that persists. Built for production.
 
-⭐ **70,644 Stars**（+53）　🍴 **8,461 Forks**（+12）　/　🟢 **1,214 Open Issues**　/　Python
+⭐ **70,690 Stars**（+46）　🍴 **8,468 Forks**（+7）　/　🟢 **1,223 Open Issues**　/　Python
 
 Topics: `agentic-memory` / `agentic-memory-system` / `agents` / `ai` / `ai-agents` / `chatgpt` / `genai` / `llm`
 
@@ -758,7 +758,7 @@ Topics: `agentic-memory` / `agentic-memory-system` / `agents` / `ai` / `ai-agent
 
 God's Eye View: a spy satellite simulator in your browser, except the data is real. Live open source spatial intelligence on a photorealistic 3D globe. Official site: godseyeview.ai
 
-⭐ **69,579 Stars**（+80）　🍴 **13,876 Forks**（+20）　/　🟢 **467 Open Issues**　/　JavaScript
+⭐ **69,662 Stars**（+83）　🍴 **13,892 Forks**（+16）　/　🟢 **452 Open Issues**　/　JavaScript
 
 Topics: `3d-globe` / `cesium` / `flight-tracking` / `geospatial` / `geospatial-intelligence` / `gis` / `osint` / `photogrammetry`
 
@@ -766,7 +766,7 @@ Topics: `3d-globe` / `cesium` / `flight-tracking` / `geospatial` / `geospatial-i
 
 A coding agent for open models like Kimi K3.1 and GLM 5.3
 
-⭐ **69,089 Stars**（+1）　🍴 **5,951 Forks**（-1）　/　🟢 **36 Open Issues**　/　Rust
+⭐ **69,093 Stars**（+4）　🍴 **5,956 Forks**（+5）　/　🟢 **36 Open Issues**　/　Rust
 
 Topics: `acp` / `coding-agent` / `deepseek` / `kimi` / `python` / `qwen` / `rust`
 
@@ -774,7 +774,7 @@ Topics: `acp` / `coding-agent` / `deepseek` / `kimi` / `python` / `qwen` / `rust
 
 An open-source, self-hostable PaaS alternative to Vercel, Heroku & Netlify that lets you easily deploy static sites, databases, full-stack applications and 360+ one-click services on your own servers.
 
-⭐ **68,417 Stars**（+25）　🍴 **6,306 Forks**（+4）　/　🟢 **37 Open Issues**　/　PHP
+⭐ **68,445 Stars**（+28）　🍴 **6,308 Forks**（+2）　/　🟢 **30 Open Issues**　/　PHP
 
 Topics: `coolify` / `databases` / `deployment` / `docker` / `docker-compose` / `inertiajs` / `laravel` / `mariadb`
 
@@ -782,7 +782,7 @@ Topics: `coolify` / `databases` / `deployment` / `docker` / `docker-compose` / `
 
 DeepTutor: Lifelong Personalized Tutoring. Open-Source Docs:
 
-⭐ **68,033 Stars**（+187）　🍴 **8,224 Forks**（+25）　/　🟢 **499 Open Issues**　/　Python
+⭐ **68,159 Stars**（+126）　🍴 **8,254 Forks**（+30）　/　🟢 **542 Open Issues**　/　Python
 
 Topics: `ai-agents` / `ai-tutor` / `clawbot` / `cli-tool` / `deepresearch` / `interactive-learning` / `learning` / `multi-agent-systems`
 
@@ -790,7 +790,7 @@ Topics: `ai-agents` / `ai-tutor` / `clawbot` / `cli-tool` / `deepresearch` / `in
 
 Curated list of design and UI resources from stock photos, web templates, CSS frameworks, UI libraries, tools and much more
 
-⭐ **67,604 Stars**（+6）　🍴 **12,296 Forks**（±0）　/　🟢 **5 Open Issues**　/　不明
+⭐ **67,611 Stars**（+7）　🍴 **12,298 Forks**（+2）　/　🟢 **5 Open Issues**　/　不明
 
 Topics: `topicなし`
 
@@ -798,259 +798,259 @@ Topics: `topicなし`
 
 The official gpt4free repository \| various collection of powerful language models \| opus 4.6 gpt 5.3 kimi 2.5 deepseek v3.2 gemini 3
 
-⭐ **67,223 Stars**（+6）　🍴 **13,408 Forks**（±0）　/　🟢 **8 Open Issues**　/　Python
+⭐ **67,227 Stars**（+4）　🍴 **13,404 Forks**（-4）　/　🟢 **8 Open Issues**　/　Python
 
 Topics: `chatbot` / `chatbots` / `chatgpt` / `chatgpt-4` / `chatgpt-api` / `chatgpt-free` / `chatgpt4` / `deepseek`
 
-## 100位 [ayghri/i-have-adhd](https://github.com/ayghri/i-have-adhd)
+## 100位 [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills)
 
-A skill to stop your coding agent from burying the answer. ADHD-friendly output.
+Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.
 
-⭐ **66,913 Stars**（+143）　🍴 **3,955 Forks**（+13）　/　🟢 **47 Open Issues**　/　Python
+⭐ **67,077 Stars**（+167）　🍴 **10,036 Forks**（+37）　/　🟢 **49 Open Issues**　/　JavaScript
 
-Topics: `adhd` / `claude-` / `claude-code-plugin` / `claude-skills` / `developer-tools` / `productivity`
+Topics: `agent-skills` / `ai-agents` / `ai-seo` / `claude` / `claude-code` / `claude-code-plugin` / `claude-skills` / `codex`
 
 # 最近プッシュされたMCP・関連ツール候補
 
 スター数ランキングとは別に、最近コードがプッシュされたリポジトリを表示します。古いスター数だけではなく、現在も開発が動いていそうな候補を探すための一覧です。
 
-## プッシュ順 1位 [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)
-
-The agent that grows with you
-
-⭐ **273,928 Stars**（+390）　🍴 **62,542 Forks**（-16）　/　Python　/　最終プッシュ: 2026-12-17
-
-Topics: `ai` / `ai-agent` / `ai-agents` / `anthropic` / `chatgpt` / `claude` / `claude-code` / `codex`
-
-## プッシュ順 2位 [Yeachan-Heo/oh-my-codex](https://github.com/Yeachan-Heo/oh-my-codex)
-
-OmX - Oh My codeX: Your codex is not alone. Add hooks, agent teams, HUDs, and so much more.
-
-⭐ **33,961 Stars**（+8）　🍴 **2,550 Forks**（+1）　/　TypeScript　/　最終プッシュ: 2026-12-17
-
-Topics: `topicなし`
-
-## プッシュ順 3位 [tursodatabase/turso](https://github.com/tursodatabase/turso)
-
-A SQL database in Rust: SQLite-compatible, now also speaking Postgres (experimental). The LLVM of databases.
-
-⭐ **25,594 Stars**（+15）　🍴 **1,618 Forks**（+7）　/　Rust　/　最終プッシュ: 2026-12-17
-
-Topics: `database` / `embedded-database` / `sql` / `sqlite3` / `webassembly`
-
-## プッシュ順 4位 [openclaw/openclaw](https://github.com/openclaw/openclaw)
+## プッシュ順 1位 [openclaw/openclaw](https://github.com/openclaw/openclaw)
 
 The AI that really does things. Any OS. Any Platform. The lobster way. 🦞
 
-⭐ **396,373 Stars**（+48）　🍴 **83,239 Forks**（+9）　/　TypeScript　/　最終プッシュ: 2026-12-17
+⭐ **396,414 Stars**（+41）　🍴 **83,255 Forks**（+16）　/　TypeScript　/　最終プッシュ: 2026-12-18
 
 Topics: `ai` / `assistant` / `crustacean` / `molty` / `openclaw` / `own-your-data` / `personal`
 
-## プッシュ順 5位 [LibreChat-AI/LibreChat](https://github.com/LibreChat-AI/LibreChat)
-
-The open-source, self-hosted AI platform. Unified access to OpenAI, Claude, Gemini, DeepSeek, local models & more. Features Agents, Subagents, MCP, Skills, Artifacts, Code Interpreter, Web Search, Memory, Projects, Scheduled Chats, Agent Channels, multimodal chat, Voice & Image Generation, and secure multi-user access. Every AI for Everyone.
-
-⭐ **48,328 Stars**（+42）　🍴 **9,972 Forks**（+3）　/　TypeScript　/　最終プッシュ: 2026-12-17
-
-Topics: `agentic-ai` / `ai` / `ai-agents` / `anthropic` / `artificial-intelligence` / `claude` / `deepseek` / `gemini`
-
-## プッシュ順 6位 [paperclipai/paperclip](https://github.com/paperclipai/paperclip)
-
-The open-source app everyone uses to manage agents at work
-
-⭐ **122,703 Stars**（+280）　🍴 **20,497 Forks**（+39）　/　TypeScript　/　最終プッシュ: 2026-12-17
-
-Topics: `acpx` / `agent-orchestration` / `agent-skills` / `agentic-ai` / `ai-agents` / `ai-engineering` / `ai-governance` / `ai-tools`
-
-## プッシュ順 7位 [headroomlabs-ai/headroom](https://github.com/headroomlabs-ai/headroom)
-
-Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20% fewer tokens for coding agents, 60-95% fewer tokens for JSON, same answers. Library, proxy, MCP server.
-
-⭐ **82,231 Stars**（+50）　🍴 **6,523 Forks**（+7）　/　Python　/　最終プッシュ: 2026-12-17
-
-Topics: `agent` / `ai` / `anthropic` / `claude-code` / `compression` / `context-engineering` / `context-window` / `cursor`
-
-## プッシュ順 8位 [onyx-dot-app/onyx](https://github.com/onyx-dot-app/onyx)
+## プッシュ順 2位 [onyx-dot-app/onyx](https://github.com/onyx-dot-app/onyx)
 
 Open Source AI Platform - AI Chat with advanced features that works with every LLM
 
-⭐ **33,849 Stars**（+13）　🍴 **4,826 Forks**（+2）　/　Python　/　最終プッシュ: 2026-12-17
+⭐ **33,859 Stars**（+10）　🍴 **4,835 Forks**（+9）　/　Python　/　最終プッシュ: 2026-12-18
 
 Topics: `ai` / `ai-chat` / `chatgpt` / `chatui` / `enterprise-search` / `gen-ai` / `information-retrieval` / `llm`
 
-## プッシュ順 9位 [manaflow-ai/cmux](https://github.com/manaflow-ai/cmux)
+## プッシュ順 3位 [rocketride-org/rocketride-server](https://github.com/rocketride-org/rocketride-server)
+
+RocketRide is an open source AI meta-harness with the only enterprise-grade runtime built on C++. Build, test and publish durable agents that scale in production.
+
+⭐ **19,844 Stars**（-1）　🍴 **8,547 Forks**（-4）　/　Python　/　最終プッシュ: 2026-12-18
+
+Topics: `agent-framework` / `agent-harness` / `agent-orchestration` / `agentic-ai` / `ai-agents` / `ai-observability` / `cpp` / `document-processing`
+
+## プッシュ順 4位 [coleam00/Archon](https://github.com/coleam00/Archon)
+
+The first open-source harness builder for AI coding. Make AI coding deterministic and repeatable.
+
+⭐ **24,153 Stars**（+17）　🍴 **3,546 Forks**（-2）　/　TypeScript　/　最終プッシュ: 2026-12-18
+
+Topics: `ai` / `automation` / `bun` / `claude` / `cli` / `coding-assistant` / `developer-tools` / `typescript`
+
+## プッシュ順 5位 [manaflow-ai/cmux](https://github.com/manaflow-ai/cmux)
 
 Open source Ghostty-based macOS terminal with vertical tabs and notifications for AI coding agents. Built for multitasking, organization, and programmability.
 
-⭐ **29,238 Stars**（+25）　🍴 **2,761 Forks**（+15）　/　Swift　/　最終プッシュ: 2026-12-17
+⭐ **29,239 Stars**（+1）　🍴 **2,766 Forks**（+5）　/　Swift　/　最終プッシュ: 2026-12-18
 
 Topics: `amp` / `claude-code` / `cli` / `codex` / `coding-agents` / `gemini` / `ghostty` / `macos`
 
-## プッシュ順 10位 [vercel/ai](https://github.com/vercel/ai)
-
-The AI Toolkit for TypeScript. From the creators of Next.js, the AI SDK is a free open-source library for building AI-powered applications and agents
-
-⭐ **28,621 Stars**（+24）　🍴 **5,960 Forks**（+22）　/　TypeScript　/　最終プッシュ: 2026-12-17
-
-Topics: `anthropic` / `artificial-intelligence` / `gemini` / `generative-ai` / `generative-ui` / `javascript` / `language-model` / `llm`
-
-## プッシュ順 11位 [atuinsh/atuin](https://github.com/atuinsh/atuin)
-
-✨ Shell history and AI agent sessions, searchable, resumable and synced across machines
-
-⭐ **33,011 Stars**（+19）　🍴 **1,100 Forks**（±0）　/　Rust　/　最終プッシュ: 2026-12-17
-
-Topics: `ai-agents` / `bash` / `claude-code` / `codex` / `fish` / `history` / `mcp` / `rust`
-
-## プッシュ順 12位 [clockworklabs/SpacetimeDB](https://github.com/clockworklabs/SpacetimeDB)
-
-Development at the speed of light
-
-⭐ **25,618 Stars**（+4）　🍴 **1,138 Forks**（+2）　/　Rust　/　最終プッシュ: 2026-12-17
-
-Topics: `database` / `dataoriented` / `game-development` / `mmorpg-server` / `relational` / `relational-database` / `web-development` / `web-framework`
-
-## プッシュ順 13位 [appwrite/appwrite](https://github.com/appwrite/appwrite)
-
-The open-source cloud for agents & devs. Including Auth, Databases, Storage, Functions, Messaging, Hosting, Realtime, WAF and more
-
-⭐ **59,009 Stars**（+39）　🍴 **5,932 Forks**（+3）　/　TypeScript　/　最終プッシュ: 2026-12-17
-
-Topics: `android` / `appwrite` / `backend` / `backend-as-a-service` / `docker` / `firebase` / `firewall` / `flutter`
-
-## プッシュ順 14位 [code-yeongyu/oh-my-openagent](https://github.com/code-yeongyu/oh-my-openagent)
-
-OmO: Just type "mass ulw" keyword with your prompt. Now you are the master of graph engineering.
-
-⭐ **71,573 Stars**（+28）　🍴 **5,874 Forks**（+4）　/　TypeScript　/　最終プッシュ: 2026-12-17
-
-Topics: `ai` / `ai-agents` / `anthropic` / `chatgpt` / `claude` / `claude-skills` / `codex` / `cursor`
-
-## プッシュ順 15位 [simstudioai/sim](https://github.com/simstudioai/sim)
-
-Translate company workflows into background agents. 280+ integrations, durable execution, and observability.
-
-⭐ **30,327 Stars**（+5）　🍴 **3,960 Forks**（-1）　/　TypeScript　/　最終プッシュ: 2026-12-17
-
-Topics: `agent-workflow` / `agentic-workflow` / `agents` / `ai` / `aiagents` / `anthropic` / `artificial-intelligence` / `automation`
-
-## プッシュ順 16位 [ollama/ollama](https://github.com/ollama/ollama)
-
-Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.
-
-⭐ **190,526 Stars**（+126）　🍴 **19,679 Forks**（+29）　/　Go　/　最終プッシュ: 2026-12-17
-
-Topics: `deepseek` / `gemma` / `glm` / `go` / `golang` / `gpt-oss` / `llama` / `llm`
-
-## プッシュ順 17位 [different-ai/openwork](https://github.com/different-ai/openwork)
-
-The open-source alternative to Claude Cowork (powered by opencode)
-
-⭐ **24,811 Stars**（+11）　🍴 **2,548 Forks**（+4）　/　TypeScript　/　最終プッシュ: 2026-12-17
-
-Topics: `ai-agent` / `ai-agents` / `claude-cowork` / `claude-cowork-alternative` / `claude-desktop` / `desktop-app` / `local-llm` / `mcp`
-
-## プッシュ順 18位 [langfuse/langfuse](https://github.com/langfuse/langfuse)
-
-🪢 Open source AI engineering platform: AI Gateway, agent observability, evals, and prompt/skill management, built on OpenTelemetry. One open platform for every...
-
-⭐ **38,765 Stars**（+52）　🍴 **4,489 Forks**（+5）　/　TypeScript　/　最終プッシュ: 2026-12-17
-
-Topics: `ai-gateway` / `analytics` / `evaluation` / `gateway` / `langchain` / `large-language-models` / `llama-index` / `llm`
-
-## プッシュ順 19位 [microsoft/playwright](https://github.com/microsoft/playwright)
-
-Playwright is a framework for Web Testing and Automation. It allows testing Chromium, Firefox and WebKit with a single API.
-
-⭐ **102,768 Stars**（+85）　🍴 **7,220 Forks**（+13）　/　TypeScript　/　最終プッシュ: 2026-12-17
-
-Topics: `automation` / `chrome` / `chromium` / `e2e-testing` / `electron` / `end-to-end-testing` / `firefox` / `javascript`
-
-## プッシュ順 20位 [stablyai/orca](https://github.com/stablyai/orca)
-
-Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.
-
-⭐ **191,780 Stars**（+3,065）　🍴 **12,377 Forks**（+192）　/　TypeScript　/　最終プッシュ: 2026-12-17
-
-Topics: `agent-ide` / `ai-agents` / `automation` / `bot` / `claude-code` / `codex` / `ghostty` / `grok-bot`
-
-## プッシュ順 21位 [pingdotgg/t3code](https://github.com/pingdotgg/t3code)
-
-The best way to control Claude Code, Codex and more from any computer or phone
-
-⭐ **103,955 Stars**（+1,025）　🍴 **17,434 Forks**（+147）　/　TypeScript　/　最終プッシュ: 2026-12-17
-
-Topics: `agent-orchestration` / `agents` / `ai` / `chatgpt` / `claude` / `claude-code` / `code` / `vibe-coding`
-
-## プッシュ順 22位 [pipecat-ai/pipecat](https://github.com/pipecat-ai/pipecat)
+## プッシュ順 6位 [pipecat-ai/pipecat](https://github.com/pipecat-ai/pipecat)
 
 Open Source framework for voice agents, multimodal apps, and realtime AI. Maintained by Daily and the community.
 
-⭐ **17,888 Stars**（+29）　🍴 **3,371 Forks**（+8）　/　Python　/　最終プッシュ: 2026-12-17
+⭐ **17,916 Stars**（+28）　🍴 **3,377 Forks**（+6）　/　Python　/　最終プッシュ: 2026-12-18
 
 Topics: `ai` / `chatbot-framework` / `chatbots` / `real-time` / `voice` / `voice-assistant`
 
-## プッシュ順 23位 [microsoft/playwright-mcp](https://github.com/microsoft/playwright-mcp)
+## プッシュ順 7位 [earthtojake/text-to-cad](https://github.com/earthtojake/text-to-cad)
 
-Playwright MCP server
+Design physical products with AI
 
-⭐ **41,177 Stars**（+40）　🍴 **3,632 Forks**（+7）　/　TypeScript　/　最終プッシュ: 2026-12-17
+⭐ **29,033 Stars**（+66）　🍴 **2,783 Forks**（+8）　/　Python　/　最終プッシュ: 2026-12-18
 
-Topics: `mcp` / `playwright`
+Topics: `agents` / `ai-agents` / `cad` / `mechanical-engineering` / `robotics` / `step` / `stl` / `stp`
 
-## プッシュ順 24位 [BerriAI/litellm](https://github.com/BerriAI/litellm)
+## プッシュ順 8位 [pubkey/rxdb](https://github.com/pubkey/rxdb)
+
+The local-first database that runs on every JS runtime and replicates with your existing backend - no vendor, no lock-in -
+
+⭐ **23,471 Stars**（+3）　🍴 **1,187 Forks**（+1）　/　TypeScript　/　最終プッシュ: 2026-12-18
+
+Topics: `angular` / `browser-database` / `couchdb` / `crdt` / `database` / `firebase` / `graphql` / `indexeddb`
+
+## プッシュ順 9位 [sgl-project/sglang](https://github.com/sgl-project/sglang)
+
+SGLang is a high-performance serving framework for large language models and multimodal models.
+
+⭐ **40,003 Stars**（+52）　🍴 **11,733 Forks**（+42）　/　Python　/　最終プッシュ: 2026-12-18
+
+Topics: `attention` / `blackwell` / `cuda` / `deepseek` / `diffusion` / `glm` / `gpt-oss` / `inference`
+
+## プッシュ順 10位 [BerriAI/litellm](https://github.com/BerriAI/litellm)
 
 The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]
 
-⭐ **65,232 Stars**（+75）　🍴 **14,179 Forks**（+33）　/　Python　/　最終プッシュ: 2026-12-17
+⭐ **65,291 Stars**（+59）　🍴 **14,203 Forks**（+24）　/　Python　/　最終プッシュ: 2026-12-18
 
 Topics: `ai-gateway` / `anthropic` / `azure-openai` / `bedrock` / `gateway` / `langchain` / `litellm` / `llm`
 
-## プッシュ順 25位 [mastra-ai/mastra](https://github.com/mastra-ai/mastra)
+## プッシュ順 11位 [getpaseo/paseo](https://github.com/getpaseo/paseo)
 
-Mastra is the modern TypeScript framework for AI-powered applications and agents.
+Orchestrate multiple coding agents from desktop and mobile
 
-⭐ **30,254 Stars**（+19）　🍴 **3,230 Forks**（+7）　/　TypeScript　/　最終プッシュ: 2026-12-17
+⭐ **28,403 Stars**（+76）　🍴 **3,546 Forks**（+19）　/　TypeScript　/　最終プッシュ: 2026-12-18
 
-Topics: `agents` / `ai` / `chatbots` / `evals` / `javascript` / `llm` / `mcp` / `nextjs`
+Topics: `ade` / `agents` / `android` / `claude-code` / `codex` / `copilot` / `developer-tools` / `hermes`
 
-## プッシュ順 26位 [gastownhall/beads](https://github.com/gastownhall/beads)
+## プッシュ順 12位 [yetone/magpie](https://github.com/yetone/magpie)
 
-Beads - A memory upgrade for your coding agent
+Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.
 
-⭐ **29,704 Stars**（+20）　🍴 **2,001 Forks**（-2）　/　Go　/　最終プッシュ: 2026-12-17
+⭐ **50,226 Stars**（+344）　🍴 **4,746 Forks**（+49）　/　Go　/　最終プッシュ: 2026-12-18
 
-Topics: `agents` / `claude-code` / `coding`
+Topics: `ai-agents` / `chatgpt` / `claude` / `claude-code` / `codex` / `deepseek` / `gemini-cli` / `github-copilot`
 
-## プッシュ順 27位 [ersinkoc/phonebox](https://github.com/ersinkoc/phonebox)
+## プッシュ順 13位 [stablyai/orca](https://github.com/stablyai/orca)
 
-Turn an old Android phone into a customizable desk panel and touch control deck for Windows, Linux and macOS. 124 widgets and 30 templates for system stats, AI coding, media and automation, in 13 languages. USB or paired Wi-Fi. No cloud required.
+Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.
 
-⭐ **17,769 Stars**（前日なし）　🍴 **1,763 Forks**（前日なし）　/　JavaScript　/　最終プッシュ: 2026-12-17
+⭐ **194,406 Stars**（+2,626）　🍴 **12,566 Forks**（+189）　/　TypeScript　/　最終プッシュ: 2026-12-18
 
-Topics: `android` / `claude-code` / `codex` / `dashboard` / `desk-panel` / `dotnet` / `home-assistant` / `linux`
+Topics: `ade` / `agent-ide` / `ai-agents` / `automation` / `bot` / `claude-code` / `codex` / `ghostty`
 
-## プッシュ順 28位 [unslothai/unsloth](https://github.com/unslothai/unsloth)
+## プッシュ順 14位 [block/buzz](https://github.com/block/buzz)
 
-Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.
+A hive mind communication platform
 
-⭐ **84,488 Stars**（+114）　🍴 **7,909 Forks**（-52）　/　Python　/　最終プッシュ: 2026-12-17
+⭐ **38,163 Stars**（+16）　🍴 **4,983 Forks**（-1）　/　Rust　/　最終プッシュ: 2026-12-18
 
-Topics: `agent` / `ai` / `chatgpt` / `deepseek` / `fine-tuning` / `gemma` / `image-generation` / `llama`
+Topics: `topicなし`
 
-## プッシュ順 29位 [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill)
+## プッシュ順 15位 [longbridge/gpui-kit](https://github.com/longbridge/gpui-kit)
 
-Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages
+Rust GUI components for building fantastic cross-platform desktop application by using GPUI.
 
-⭐ **130,363 Stars**（+362）　🍴 **8,843 Forks**（+25）　/　JavaScript　/　最終プッシュ: 2026-12-17
+⭐ **23,453 Stars**（+147）　🍴 **1,470 Forks**（+13）　/　Rust　/　最終プッシュ: 2026-12-18
 
-Topics: `agent-skills` / `ai-agents` / `anti-slop` / `claude-code` / `codex` / `cursor` / `design-system` / `frontend`
+Topics: `desktop-application` / `gpui` / `rust` / `uikit`
+
+## プッシュ順 16位 [LibreChat-AI/LibreChat](https://github.com/LibreChat-AI/LibreChat)
+
+The open-source, self-hosted AI platform. Unified access to OpenAI, Claude, Gemini, DeepSeek, local models & more. Features Agents, Subagents, MCP, Skills, Artifacts, Code Interpreter, Web Search, Memory, Projects, Scheduled Chats, Agent Channels, multimodal chat, Voice & Image Generation, and secure multi-user access. Every AI for Everyone.
+
+⭐ **48,358 Stars**（+30）　🍴 **9,975 Forks**（+3）　/　TypeScript　/　最終プッシュ: 2026-12-18
+
+Topics: `agentic-ai` / `ai` / `ai-agents` / `anthropic` / `artificial-intelligence` / `claude` / `deepseek` / `gemini`
+
+## プッシュ順 17位 [pydantic/pydantic-ai](https://github.com/pydantic/pydantic-ai)
+
+How Python does AI. Agents, realtime voice, image generation, embeddings. Every model, every interface, typed end to end.
+
+⭐ **21,786 Stars**（+30）　🍴 **3,500 Forks**（+15）　/　Python　/　最終プッシュ: 2026-12-18
+
+Topics: `agent-framework` / `genai` / `harness` / `harness-engineering` / `llm` / `pydantic` / `python`
+
+## プッシュ順 18位 [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)
+
+The agent that grows with you
+
+⭐ **274,258 Stars**（+330）　🍴 **62,664 Forks**（+122）　/　Python　/　最終プッシュ: 2026-12-18
+
+Topics: `ai` / `ai-agent` / `ai-agents` / `anthropic` / `chatgpt` / `claude` / `claude-code` / `codex`
+
+## プッシュ順 19位 [trycua/cua](https://github.com/trycua/cua)
+
+Scale computer-use 2.0 with open-source drivers, cross-OS sandboxes, and benchmarks for training, evaluation, and data generation.
+
+⭐ **36,335 Stars**（+117）　🍴 **2,750 Forks**（+11）　/　Rust　/　最終プッシュ: 2026-12-18
+
+Topics: `agent` / `ai-agent` / `apple` / `computer-use` / `computer-use-agent` / `containerization` / `cua` / `desktop-automation`
+
+## プッシュ順 20位 [ersinkoc/phonebox](https://github.com/ersinkoc/phonebox)
+
+Turn an old Android phone into a desk panel and touch control deck for Windows, Linux and macOS: over 160 widgets and 35 templates for PC stats, AI coding quotas and sessions, media, smart home and automation, in 25 languages. USB or paired Wi-Fi; no root, no account, no cloud.
+
+⭐ **18,165 Stars**（+396）　🍴 **1,799 Forks**（+36）　/　JavaScript　/　最終プッシュ: 2026-12-18
+
+Topics: `ai-coding` / `android` / `claude-code` / `codex` / `control-deck` / `dashboard` / `desk-panel` / `dotnet`
+
+## プッシュ順 21位 [tursodatabase/turso](https://github.com/tursodatabase/turso)
+
+A SQL database in Rust: SQLite-compatible, now also speaking Postgres (experimental). The LLVM of databases.
+
+⭐ **25,611 Stars**（+17）　🍴 **1,619 Forks**（+1）　/　Rust　/　最終プッシュ: 2026-12-18
+
+Topics: `database` / `embedded-database` / `sql` / `sqlite3` / `webassembly`
+
+## プッシュ順 22位 [QwenLM/qwen-code](https://github.com/QwenLM/qwen-code)
+
+Open-source AI coding agent for terminal, IDE, desktop, browser & chat — MCP, subagents, skills, multi-model (OpenAI/Anthropic/Gemini/Qwen) & SDK.
+
+⭐ **31,469 Stars**（+25）　🍴 **3,659 Forks**（+7）　/　TypeScript　/　最終プッシュ: 2026-12-18
+
+Topics: `agentic` / `ai` / `ai-agent` / `ai-coding` / `cli` / `coding-agent` / `developer-tools` / `llm`
+
+## プッシュ順 23位 [anefzaoui/misterdownloadmanager](https://github.com/anefzaoui/misterdownloadmanager)
+
+misterdownloadmanager: The ultimate open-source, clean-room download manager written from scratch in pure Rust for Windows, Mac, and Linux
+
+⭐ **25,683 Stars**（+289）　🍴 **2,117 Forks**（+13）　/　Rust　/　最終プッシュ: 2026-12-18
+
+Topics: `bittorrent-client` / `debrid` / `download-accelerator` / `download-manager` / `downloadmanager` / `egui` / `file-downloader` / `gallery-dl`
+
+## プッシュ順 24位 [simstudioai/sim](https://github.com/simstudioai/sim)
+
+Translate company workflows into background agents. 280+ integrations, durable execution, and observability.
+
+⭐ **30,325 Stars**（-2）　🍴 **3,960 Forks**（±0）　/　TypeScript　/　最終プッシュ: 2026-12-18
+
+Topics: `agent-workflow` / `agentic-workflow` / `agents` / `ai` / `aiagents` / `anthropic` / `artificial-intelligence` / `automation`
+
+## プッシュ順 25位 [lightpanda-io/browser](https://github.com/lightpanda-io/browser)
+
+Lightpanda: the headless browser designed for AI and automation
+
+⭐ **43,493 Stars**（+52）　🍴 **2,230 Forks**（+3）　/　Zig　/　最終プッシュ: 2026-12-18
+
+Topics: `browser` / `browser-automation` / `cdp` / `headless` / `lightpanda` / `playwright` / `puppeteer` / `zig`
+
+## プッシュ順 26位 [milind-soni/OpenMausBot](https://github.com/milind-soni/OpenMausBot)
+
+Open-source Grok Bot alternative with a virtual machine that bots can use
+
+⭐ **32,772 Stars**（+85）　🍴 **4,751 Forks**（+20）　/　TypeScript　/　最終プッシュ: 2026-12-18
+
+Topics: `ai-agents` / `claude-code` / `codex` / `computer-use` / `docker` / `electron` / `grok` / `grok-bot`
+
+## プッシュ順 27位 [morluto/rea](https://github.com/morluto/rea)
+
+Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:
+
+⭐ **503,950 Stars**（+1,060）　🍴 **120,540 Forks**（+140）　/　TypeScript　/　最終プッシュ: 2026-12-18
+
+Topics: `agent-skills` / `ai` / `android` / `claude-code` / `cli` / `cpp` / `dsh-plugin` / `html`
+
+## プッシュ順 28位 [CherryHQ/cherry-studio](https://github.com/CherryHQ/cherry-studio)
+
+Your AI workspace for models, agents, and productivity.
+
+⭐ **54,540 Stars**（+27）　🍴 **5,418 Forks**（+14）　/　TypeScript　/　最終プッシュ: 2026-12-18
+
+Topics: `agent-skills` / `agent-workspace` / `agentic-workspace` / `ai-agents` / `ai-models` / `ai-productivity` / `ai-workspace` / `computer-use`
+
+## プッシュ順 29位 [kortix-ai/CompanyOS](https://github.com/kortix-ai/CompanyOS)
+
+Kortix CompanyOS – the open-source operating system for the AI-native company. Connect every data source, orchestrate agents, and keep their skills, memory and connectors in one git repo you own. Any model, in our cloud or yours.
+
+⭐ **20,931 Stars**（-1）　🍴 **3,489 Forks**（-1）　/　TypeScript　/　最終プッシュ: 2026-12-18
+
+Topics: `agent-orchestration` / `agent-platform` / `agentic-ai` / `ai` / `ai-agents` / `ai-assistant` / `ai-workspace` / `company-as-code`
 
 ## プッシュ順 30位 [meta/astryx](https://github.com/meta/astryx)
 
 An open source design system that's fully customizable and agent ready
 
-⭐ **36,568 Stars**（+105）　🍴 **2,825 Forks**（+10）　/　TypeScript　/　最終プッシュ: 2026-12-17
+⭐ **36,654 Stars**（+86）　🍴 **2,840 Forks**（+15）　/　TypeScript　/　最終プッシュ: 2026-12-18
 
 Topics: `topicなし`
 
