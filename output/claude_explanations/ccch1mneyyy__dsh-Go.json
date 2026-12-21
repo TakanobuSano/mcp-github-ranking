@@ -1,0 +1,28 @@
+{
+  "full_name": "ccch1mneyyy/dsh-Go",
+  "url": "https://github.com/ccch1mneyyy/dsh-Go",
+  "generated_at": "2026-12-21T23:20:12.066680+00:00",
+  "model": "claude-haiku-4-5-20251001",
+  "prompt_version": "v1",
+  "readme_text_sha256": "af16c8e5f9b553a207e299e8eb5d904a03c8bbe2e47249093797e0dcb909efcf",
+  "readme_length": 13971,
+  "readme_truncated_for_claude_input": false,
+  "readme_cache_path": "output/readmes/ccch1mneyyy__dsh-Go.md",
+  "readme_meta_path": "output/readmes/ccch1mneyyy__dsh-Go.json",
+  "anthropic_response_id": "msg_011CiFjB4qBwzgc7QUsGnB1Z",
+  "anthropic_stop_reason": "end_turn",
+  "anthropic_usage": {
+    "input_tokens": 5350,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 114,
+    "service_tier": "standard",
+    "inference_geo": "not_available",
+    "speed": "standard"
+  },
+  "explanation_cache_path": "output/claude_explanations/ccch1mneyyy__dsh-Go.md"
+}
