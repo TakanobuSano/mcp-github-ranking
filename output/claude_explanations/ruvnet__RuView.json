@@ -1,0 +1,28 @@
+{
+  "full_name": "ruvnet/RuView",
+  "url": "https://github.com/ruvnet/RuView",
+  "generated_at": "2026-12-23T23:20:53.359585+00:00",
+  "model": "claude-haiku-4-5-20251001",
+  "prompt_version": "v1",
+  "readme_text_sha256": "cda37d13c664afc5e24aa9758d74736e741b842751795d4e5e5cf379ec6261e0",
+  "readme_length": 76349,
+  "readme_truncated_for_claude_input": true,
+  "readme_cache_path": "output/readmes/ruvnet__RuView.md",
+  "readme_meta_path": "output/readmes/ruvnet__RuView.json",
+  "anthropic_response_id": "msg_011CiKWqsfpNVJzhVQgqELwu",
+  "anthropic_stop_reason": "end_turn",
+  "anthropic_usage": {
+    "input_tokens": 10601,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 154,
+    "service_tier": "standard",
+    "inference_geo": "not_available",
+    "speed": "standard"
+  },
+  "explanation_cache_path": "output/claude_explanations/ruvnet__RuView.md"
+}

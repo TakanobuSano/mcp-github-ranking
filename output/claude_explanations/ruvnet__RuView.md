@@ -1,0 +1,1 @@
+WiFiの電波をリアルタイム空間認識に変換するRuViewは、ESP32センサーでChannel State Information(CSI)を取得し、カメラなしで人の存在・呼吸・心拍を検出します。Rust製で、Home AssistantやApple Home対応、Hugging Faceの事前学習モデル(82.3%精度)を搭載。$9のESP32ノードで壁越し検知が可能で、IoTやスマートホーム自動化に活用できそうです。

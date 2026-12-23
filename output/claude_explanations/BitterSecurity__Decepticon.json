@@ -1,0 +1,28 @@
+{
+  "full_name": "BitterSecurity/Decepticon",
+  "url": "https://github.com/BitterSecurity/Decepticon",
+  "generated_at": "2026-12-23T23:20:25.609175+00:00",
+  "model": "claude-haiku-4-5-20251001",
+  "prompt_version": "v1",
+  "readme_text_sha256": "9c6ebccbe191d95760fa0f4bd7c7553190c0f9e9e07d300fc19fc0e630477643",
+  "readme_length": 25650,
+  "readme_truncated_for_claude_input": false,
+  "readme_cache_path": "output/readmes/BitterSecurity__Decepticon.md",
+  "readme_meta_path": "output/readmes/BitterSecurity__Decepticon.json",
+  "anthropic_response_id": "msg_011CiKWosUMWFr9t8CfBsRig",
+  "anthropic_stop_reason": "end_turn",
+  "anthropic_usage": {
+    "input_tokens": 8473,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 119,
+    "service_tier": "standard",
+    "inference_geo": "not_available",
+    "speed": "standard"
+  },
+  "explanation_cache_path": "output/claude_explanations/BitterSecurity__Decepticon.md"
+}
