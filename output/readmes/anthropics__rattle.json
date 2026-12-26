@@ -1,0 +1,20 @@
+{
+  "full_name": "anthropics/rattle",
+  "url": "https://github.com/anthropics/rattle",
+  "readme_cache_path": "output/readmes/anthropics__rattle.md",
+  "fetched_at": "2026-12-26T23:19:24.305517+00:00",
+  "repo_pushed_at_when_fetched": "2026-12-17T18:59:46Z",
+  "readme_length": 11653,
+  "readme_available": true,
+  "github_api_url": "https://api.github.com/repos/anthropics/rattle/readme",
+  "readme_name": "README.md",
+  "readme_path": "README.md",
+  "readme_html_url": "https://github.com/anthropics/rattle/blob/main/README.md",
+  "readme_download_url": "https://raw.githubusercontent.com/anthropics/rattle/main/README.md",
+  "readme_sha": "5577fa036f0353fc485451c99d62ad8ed332d6de",
+  "readme_size": 11658,
+  "last_used_at": "2026-12-26T23:19:24.305537+00:00",
+  "readme_truncated_for_claude_input": false,
+  "claude_input_max_chars": 30000,
+  "cache_status": "fetched"
+}
