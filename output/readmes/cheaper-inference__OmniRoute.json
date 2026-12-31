@@ -1,0 +1,20 @@
+{
+  "full_name": "cheaper-inference/OmniRoute",
+  "url": "https://github.com/cheaper-inference/OmniRoute",
+  "readme_cache_path": "output/readmes/cheaper-inference__OmniRoute.md",
+  "fetched_at": "2026-12-31T23:19:39.911556+00:00",
+  "repo_pushed_at_when_fetched": "2026-12-31T21:00:54Z",
+  "readme_length": 232891,
+  "readme_available": true,
+  "github_api_url": "https://api.github.com/repos/cheaper-inference/OmniRoute/readme",
+  "readme_name": "README.md",
+  "readme_path": "README.md",
+  "readme_html_url": "https://github.com/cheaper-inference/OmniRoute/blob/release/v3.8.57/README.md",
+  "readme_download_url": "https://raw.githubusercontent.com/cheaper-inference/OmniRoute/release/v3.8.57/README.md",
+  "readme_sha": "2ebdba6fdaa14b3926a33a069a0a519943c5a435",
+  "readme_size": 234797,
+  "last_used_at": "2026-12-31T23:19:39.911577+00:00",
+  "readme_truncated_for_claude_input": true,
+  "claude_input_max_chars": 30000,
+  "cache_status": "fetched"
+}
